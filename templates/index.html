@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PC & Laptop Recommender</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<header>
+  <h1>PC &amp; Laptop Recommender</h1>
+  <p class="sub">Laptops and custom desktop builds, ranked together for your budget and use.</p>
+</header>
+
+<main>
+  <form id="form" class="panel">
+    <label>Budget (USD)
+      <input type="number" name="budget" min="150" max="20000" step="50" value="1200" required>
+    </label>
+    <label>Main use
+      <select name="use_case">
+        {% for key, label in use_cases.items() %}<option value="{{ key }}">{{ label }}</option>{% endfor %}
+      </select>
+    </label>
+    <label>Preferred brand (laptops)
+      <select name="brand" id="brand"><option value="">No preference</option></select>
+    </label>
+    <label class="wide">Anything else? <span class="hint">optional, e.g. "light, OLED screen, some Photoshop"</span>
+      <input type="text" name="q" maxlength="300" placeholder="Describe what you need">
+    </label>
+    <label>Show
+      <select name="form">{% for v, l in options.form %}<option value="{{ v }}">{{ l }}</option>{% endfor %}</select>
+    </label>
+    <label>What matters most
+      <select name="priority">{% for v, l in options.priority %}<option value="{{ v }}">{{ l }}</option>{% endfor %}</select>
+    </label>
+    <div class="checks">
+      <label class="check"><input type="checkbox" name="portable"> I need to carry it around (laptops only)</label>
+      <label class="check"><input type="checkbox" name="own_peripherals"> I already own a monitor, keyboard and mouse</label>
+    </div>
+
+    <details class="more wide" id="more">
+      <summary>More filters <span class="hint" id="active-count"></span></summary>
+      <div class="more-grid">
+        <fieldset>
+          <legend>Hardware</legend>
+          {% for key, label in [("min_ram", "Memory"), ("min_storage", "Storage"), ("cpu_brand", "Processor"), ("gpu", "Graphics")] %}
+          <label>{{ label }}
+            <select name="{{ key }}">{% for v, l in options[key] %}<option value="{{ v }}">{{ l }}</option>{% endfor %}</select>
+          </label>
+          {% endfor %}
+        </fieldset>
+        <fieldset>
+          <legend>Laptop only <span class="hint">(hides desktop builds)</span></legend>
+          {% for key, label in [("os", "Operating system"), ("screen", "Screen size"), ("max_weight", "Weight"), ("min_refresh", "Refresh rate")] %}
+          <label>{{ label }}
+            <select name="{{ key }}">{% for v, l in options[key] %}<option value="{{ v }}">{{ l }}</option>{% endfor %}</select>
+          </label>
+          {% endfor %}
+          <label class="check"><input type="checkbox" name="oled"> OLED screen</label>
+        </fieldset>
+      </div>
+      <button type="button" class="link" id="reset-filters">Clear filters</button>
+    </details>
+    <button type="submit">Find recommendations</button>
+  </form>
+
+  <section id="summary" class="summary"></section>
+  <section id="results"></section>
+</main>
+
+<footer>
+  Scores: <span id="weights">Performance 40% · Value 10% · Match 15% · Rating 10% · Budget use 25%</span>. Performance figures are approximate estimates.
+</footer>
+<script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>

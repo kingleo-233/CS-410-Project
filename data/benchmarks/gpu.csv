@@ -1,0 +1,90 @@
+# Approximate relative GPU performance index (desktop RTX 4090 = 100) and typical board power (W).
+# Hand-compiled from public review summaries; values are rough tiers, not exact benchmarks.
+chip,variant,score,power_w
+GeForce RTX 5090,desktop,130,575
+GeForce RTX 4090,desktop,100,450
+GeForce RTX 5080,desktop,85,360
+GeForce RTX 4080 SUPER,desktop,80,320
+GeForce RTX 4080,desktop,78,320
+Radeon RX 7900 XTX,desktop,79,355
+GeForce RTX 5070 Ti,desktop,74,300
+Radeon RX 9070 XT,desktop,74,304
+GeForce RTX 4070 Ti SUPER,desktop,70,285
+Radeon RX 7900 XT,desktop,68,315
+Radeon RX 9070,desktop,66,220
+GeForce RTX 4070 Ti,desktop,64,285
+GeForce RTX 5070,desktop,60,250
+GeForce RTX 4070 SUPER,desktop,60,220
+Radeon RX 7900 GRE,desktop,58,260
+Radeon RX 7800 XT,desktop,54,263
+GeForce RTX 4070,desktop,52,200
+GeForce RTX 5060 Ti,desktop,46,180
+Radeon RX 7700 XT,desktop,45,245
+Radeon RX 9060 XT,desktop,42,160
+GeForce RTX 4060 Ti,desktop,40,160
+GeForce RTX 3070,desktop,40,220
+GeForce RTX 5060,desktop,38,145
+GeForce RTX 3060 Ti,desktop,35,200
+Arc B580,desktop,33,190
+Radeon RX 7600 XT,desktop,31,190
+GeForce RTX 4060,desktop,31,115
+Radeon RX 7600,desktop,30,165
+Radeon RX 6650 XT,desktop,30,180
+Arc B570,desktop,28,150
+GeForce RTX 5050,desktop,28,130
+Arc A770,desktop,28,225
+GeForce RTX 3060,desktop,26,170
+Radeon RX 6600,desktop,25,132
+Arc A750,desktop,25,225
+GeForce RTX 3050,desktop,15,115
+GeForce GTX 1650,desktop,9,75
+Radeon RX 6400,desktop,8,53
+Arc A380,desktop,7,75
+GeForce RTX 5090,laptop,62,
+GeForce RTX 4090,laptop,58,
+GeForce RTX 5080,laptop,52,
+GeForce RTX 4080,laptop,50,
+GeForce RTX 5070 Ti,laptop,42,
+GeForce RTX 5070,laptop,34,
+GeForce RTX 4070,laptop,33,
+GeForce RTX 5060,laptop,32,
+GeForce RTX 4060,laptop,30,
+GeForce RTX 5050,laptop,26,
+GeForce RTX 4050,laptop,25,
+GeForce RTX 3060,laptop,24,
+GeForce RTX 3050 Ti,laptop,15,
+GeForce RTX 3050,laptop,14,
+GeForce RTX 2050,laptop,9,
+Radeon RX 7600S,laptop,27,
+Radeon 890M,integrated,12,
+Radeon 880M,integrated,10,
+Radeon 860M,integrated,8,
+Radeon 780M,integrated,9,
+Radeon 760M,integrated,7,
+Radeon 740M,integrated,5,
+Radeon 680M,integrated,8,
+Radeon 660M,integrated,6,
+Radeon Vega,integrated,3,
+Radeon Basic,integrated,2,
+Arc B390,integrated,20,
+Arc B370,integrated,9,
+Arc 140V,integrated,10,
+Arc 130V,integrated,9,
+Arc Meteor Lake,integrated,8,
+Intel Graphics,integrated,4,
+Iris Xe,integrated,4,
+UHD Graphics,integrated,2,
+Apple M5 Pro,integrated,28,
+Apple M5,integrated,16,
+Apple A18 Pro,integrated,6,
+Apple M4 Max,integrated,38,
+Apple M4 Pro,integrated,20,
+Apple M4,integrated,12,
+Apple M3 Max,integrated,33,
+Apple M3 Pro,integrated,16,
+Apple M3,integrated,10,
+Apple M2,integrated,8,
+Apple M1,integrated,6,
+Snapdragon X2 Elite,integrated,11,
+Snapdragon X Elite,integrated,7,
+Snapdragon X Plus,integrated,6,

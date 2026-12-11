@@ -1,0 +1,25 @@
+# Approximate per-GHz single-thread performance factor by CPU architecture (Zen 3 = 1.00).
+# hybrid=1 means the core count includes efficiency cores (counted at reduced weight).
+arch,ipc,hybrid
+Zen 5,1.20,0
+Zen 4,1.10,0
+Zen 3+,1.00,0
+Zen 3,1.00,0
+Zen 2,0.85,0
+Arrow Lake,1.15,1
+Panther Lake,1.18,1
+Lunar Lake,1.15,1
+Meteor Lake,1.00,1
+Raptor Lake Refresh,1.08,1
+Raptor Lake,1.08,1
+Alder Lake,1.05,1
+Tiger Lake,0.90,0
+Low Power,0.60,0
+Apple M5,1.60,1
+Apple M4,1.50,1
+Apple A18,1.45,1
+Apple M3,1.35,1
+Apple M2,1.25,1
+Apple M1,1.20,1
+Snapdragon X2,1.30,0
+Snapdragon X,1.15,0

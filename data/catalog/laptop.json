@@ -1,0 +1,1411 @@
+{
+ "category": "laptop",
+ "note": "Products in Best Buy title format, December 2026 prices.",
+ "fetched_at": "2026-12",
+ "products": [
+  {
+   "sku": 9431609,
+   "name": "Lenovo - IdeaPad 1 15.6\" FHD Laptop - Intel Core i3-1215U - 8GB Memory - 256GB SSD - Cloud Grey",
+   "salePrice": 379.99,
+   "regularPrice": 379.99,
+   "manufacturer": "Lenovo",
+   "customerReviewAverage": 4.2,
+   "customerReviewCount": 1600,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=IdeaPad%201%2015.6%22%20FHD%20Laptop",
+   "image": null,
+   "details": [
+    {
+     "name": "Product Weight",
+     "value": "3.58 pounds"
+    }
+   ]
+  },
+  {
+   "sku": 9046513,
+   "name": "ASUS - Vivobook Go 15.6\" FHD Laptop - AMD Ryzen 3 7320U - 8GB Memory - 256GB SSD - Mixed Black",
+   "salePrice": 349.99,
+   "regularPrice": 349.99,
+   "manufacturer": "ASUS",
+   "customerReviewAverage": 4.1,
+   "customerReviewCount": 2200,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=Vivobook%20Go%2015.6%22%20FHD%20Laptop",
+   "image": null,
+   "details": [
+    {
+     "name": "Product Weight",
+     "value": "3.59 pounds"
+    }
+   ]
+  },
+  {
+   "sku": 9990109,
+   "name": "Acer - Aspire 3 15.6\" FHD Laptop - AMD Ryzen 5 7520U - 8GB Memory - 512GB SSD - Pure Silver",
+   "salePrice": 429.99,
+   "regularPrice": 429.99,
+   "manufacturer": "Acer",
+   "customerReviewAverage": 4.3,
+   "customerReviewCount": 2900,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=Aspire%203%2015.6%22%20FHD%20Laptop",
+   "image": null,
+   "details": [
+    {
+     "name": "Product Weight",
+     "value": "3.92 pounds"
+    }
+   ]
+  },
+  {
+   "sku": 9759008,
+   "name": "HP - 15.6\" Full HD Touch-Screen Laptop - Intel Core i5-1334U - 8GB Memory - 512GB SSD - Natural Silver",
+   "salePrice": 529.99,
+   "regularPrice": 529.99,
+   "manufacturer": "HP",
+   "customerReviewAverage": 4.2,
+   "customerReviewCount": 2600,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=15.6%22%20Full%20HD%20Touch-Screen%20Laptop",
+   "image": null,
+   "details": [
+    {
+     "name": "Product Weight",
+     "value": "3.62 pounds"
+    }
+   ]
+  },
+  {
+   "sku": 9672384,
+   "name": "ASUS - Vivobook 14 14\" WUXGA Laptop - Intel Core 5 120U - 16GB Memory - 512GB SSD - Quiet Blue",
+   "salePrice": 599.99,
+   "regularPrice": 599.99,
+   "manufacturer": "ASUS",
+   "customerReviewAverage": 4.4,
+   "customerReviewCount": 640,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=Vivobook%2014%2014%22%20WUXGA%20Laptop",
+   "image": null,
+   "details": [
+    {
+     "name": "Product Weight",
+     "value": "3.1 pounds"
+    }
+   ]
+  },
+  {
+   "sku": 9783570,
+   "name": "Lenovo - IdeaPad Slim 3 15.3\" WUXGA Laptop - AMD Ryzen 5 7535HS - 16GB Memory - 512GB SSD - Arctic Grey",
+   "salePrice": 649.99,
+   "regularPrice": 649.99,
+   "manufacturer": "Lenovo",
+   "customerReviewAverage": 4.4,
+   "customerReviewCount": 980,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=IdeaPad%20Slim%203%2015.3%22%20WUXGA%20Laptop",
+   "image": null,
+   "details": [
+    {
+     "name": "Product Weight",
+     "value": "3.53 pounds"
+    }
+   ]
+  },
+  {
+   "sku": 9487135,
+   "name": "Apple - MacBook Neo 13-inch Laptop - A18 Pro chip - 8GB Memory - 256GB SSD - Silver",
+   "salePrice": 699.0,
+   "regularPrice": 699.0,
+   "manufacturer": "Apple",
+   "customerReviewAverage": 4.6,
+   "customerReviewCount": 3100,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=MacBook%20Neo%2013-inch%20Laptop",
+   "image": null,
+   "details": [
+    {
+     "name": "Product Weight",
+     "value": "2.7 pounds"
+    }
+   ]
+  },
+  {
+   "sku": 9343023,
+   "name": "HP - OmniBook 5 16\" 2K OLED Laptop - AMD Ryzen AI 7 350 - 16GB Memory - 1TB SSD - Glacier Silver",
+   "salePrice": 949.99,
+   "regularPrice": 949.99,
+   "manufacturer": "HP",
+   "customerReviewAverage": 4.4,
+   "customerReviewCount": 220,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=OmniBook%205%2016%22%202K%20OLED%20Laptop",
+   "image": null,
+   "details": [
+    {
+     "name": "Product Weight",
+     "value": "3.9 pounds"
+    }
+   ]
+  },
+  {
+   "sku": 9118333,
+   "name": "Dell - 16 Plus 16\" 2.5K Laptop - Intel Core Ultra 7 255H - 16GB Memory - 1TB SSD - Ice Blue",
+   "salePrice": 1049.99,
+   "regularPrice": 1049.99,
+   "manufacturer": "Dell",
+   "customerReviewAverage": 4.3,
+   "customerReviewCount": 180,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=16%20Plus%2016%22%202.5K%20Laptop",
+   "image": null,
+   "details": [
+    {
+     "name": "Product Weight",
+     "value": "4.1 pounds"
+    }
+   ]
+  },
+  {
+   "sku": 9579196,
+   "name": "Lenovo - IdeaPad Slim 5 14\" WUXGA OLED Touch Laptop - AMD Ryzen 7 8845HS - 16GB Memory - 1TB SSD - Cosmic Blue",
+   "salePrice": 899.99,
+   "regularPrice": 899.99,
+   "manufacturer": "Lenovo",
+   "customerReviewAverage": 4.6,
+   "customerReviewCount": 1100,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=IdeaPad%20Slim%205%2014%22%20WUXGA%20OLED%20Touch%20Laptop",
+   "image": null,
+   "details": [
+    {
+     "name": "Product Weight",
+     "value": "3.06 pounds"
+    },
+    {
+     "name": "Display Type",
+     "value": "OLED"
+    }
+   ]
+  },
+  {
+   "sku": 9041975,
+   "name": "ASUS - Vivobook S 14 14\" OLED Laptop - Intel Core Ultra 5 226V - 16GB Memory - 512GB SSD - Neutral Black",
+   "salePrice": 949.99,
+   "regularPrice": 949.99,
+   "manufacturer": "ASUS",
+   "customerReviewAverage": 4.5,
+   "customerReviewCount": 410,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=Vivobook%20S%2014%2014%22%20OLED%20Laptop",
+   "image": null,
+   "details": [
+    {
+     "name": "Product Weight",
+     "value": "2.87 pounds"
+    }
+   ]
+  },
+  {
+   "sku": 9057352,
+   "name": "ASUS - Zenbook 14 OLED 14\" 3K 120Hz Laptop - Intel Core Ultra 7 255H - 16GB Memory - 1TB SSD - Ponder Blue",
+   "salePrice": 1199.99,
+   "regularPrice": 1199.99,
+   "manufacturer": "ASUS",
+   "customerReviewAverage": 4.6,
+   "customerReviewCount": 520,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=Zenbook%2014%20OLED%2014%22%203K%20120Hz%20Laptop",
+   "image": null,
+   "details": [
+    {
+     "name": "Product Weight",
+     "value": "2.82 pounds"
+    }
+   ]
+  },
+  {
+   "sku": 9940850,
+   "name": "ASUS - Zenbook A14 14\" OLED Copilot+ PC - Snapdragon X2 Elite - 16GB Memory - 1TB SSD - Iceland Gray",
+   "salePrice": 1299.99,
+   "regularPrice": 1299.99,
+   "manufacturer": "ASUS",
+   "customerReviewAverage": 4.5,
+   "customerReviewCount": 150,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=Zenbook%20A14%2014%22%20OLED%20Copilot%2B%20PC",
+   "image": null,
+   "details": [
+    {
+     "name": "Product Weight",
+     "value": "2.18 pounds"
+    }
+   ]
+  },
+  {
+   "sku": 9875317,
+   "name": "Microsoft - Surface Laptop Copilot+ PC 13.8\" Touch-Screen - Snapdragon X2 Elite - 16GB Memory - 512GB SSD - Platinum",
+   "salePrice": 1399.99,
+   "regularPrice": 1399.99,
+   "manufacturer": "Microsoft",
+   "customerReviewAverage": 4.5,
+   "customerReviewCount": 260,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=Surface%20Laptop%20Copilot%2B%20PC%2013.8%22%20Touch-Screen",
+   "image": null,
+   "details": [
+    {
+     "name": "Product Weight",
+     "value": "2.96 pounds"
+    }
+   ]
+  },
+  {
+   "sku": 9349274,
+   "name": "Lenovo - Yoga Slim 7i 14\" 2.8K OLED Laptop - Intel Core Ultra 7 355 - 32GB Memory - 1TB SSD - Luna Grey",
+   "salePrice": 1399.99,
+   "regularPrice": 1399.99,
+   "manufacturer": "Lenovo",
+   "customerReviewAverage": 4.6,
+   "customerReviewCount": 140,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=Yoga%20Slim%207i%2014%22%202.8K%20OLED%20Laptop",
+   "image": null,
+   "details": [
+    {
+     "name": "Product Weight",
+     "value": "2.75 pounds"
+    }
+   ]
+  },
+  {
+   "sku": 9902338,
+   "name": "HP - OmniBook X Flip 14\" 2.8K OLED Touch Laptop - Intel Core Ultra 5 325 - 16GB Memory - 512GB SSD - Atmospheric Blue",
+   "salePrice": 1099.99,
+   "regularPrice": 1099.99,
+   "manufacturer": "HP",
+   "customerReviewAverage": 4.3,
+   "customerReviewCount": 90,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=OmniBook%20X%20Flip%2014%22%202.8K%20OLED%20Touch%20Laptop",
+   "image": null,
+   "details": [
+    {
+     "name": "Product Weight",
+     "value": "3.1 pounds"
+    }
+   ]
+  },
+  {
+   "sku": 9578692,
+   "name": "Dell - XPS 14 14\" 2.8K OLED Touch Laptop - Intel Core Ultra X7 358H - 32GB Memory - 1TB SSD - Graphite",
+   "salePrice": 1699.99,
+   "regularPrice": 1699.99,
+   "manufacturer": "Dell",
+   "customerReviewAverage": 4.5,
+   "customerReviewCount": 120,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=XPS%2014%2014%22%202.8K%20OLED%20Touch%20Laptop",
+   "image": null,
+   "details": [
+    {
+     "name": "Product Weight",
+     "value": "3.02 pounds"
+    }
+   ]
+  },
+  {
+   "sku": 9515026,
+   "name": "ASUS - Zenbook S 16 16\" 3K OLED Laptop - Intel Core Ultra X9 388H - 32GB Memory - 1TB SSD - Zumaia Gray",
+   "salePrice": 1899.99,
+   "regularPrice": 1899.99,
+   "manufacturer": "ASUS",
+   "customerReviewAverage": 4.5,
+   "customerReviewCount": 70,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=Zenbook%20S%2016%2016%22%203K%20OLED%20Laptop",
+   "image": null,
+   "details": [
+    {
+     "name": "Product Weight",
+     "value": "3.31 pounds"
+    }
+   ]
+  },
+  {
+   "sku": 9330969,
+   "name": "Apple - MacBook Air 13-inch Laptop - M5 chip Built for Apple Intelligence - 16GB Memory - 512GB SSD - Sky Blue",
+   "salePrice": 1299.0,
+   "regularPrice": 1299.0,
+   "manufacturer": "Apple",
+   "customerReviewAverage": 4.8,
+   "customerReviewCount": 2400,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=MacBook%20Air%2013-inch%20Laptop",
+   "image": null,
+   "details": [
+    {
+     "name": "Product Weight",
+     "value": "2.7 pounds"
+    },
+    {
+     "name": "Screen Resolution",
+     "value": "2560 x 1664"
+    }
+   ]
+  },
+  {
+   "sku": 9069829,
+   "name": "Apple - MacBook Air 15-inch Laptop - M5 chip Built for Apple Intelligence - 16GB Memory - 512GB SSD - Midnight",
+   "salePrice": 1499.0,
+   "regularPrice": 1499.0,
+   "manufacturer": "Apple",
+   "customerReviewAverage": 4.8,
+   "customerReviewCount": 1300,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=MacBook%20Air%2015-inch%20Laptop",
+   "image": null,
+   "details": [
+    {
+     "name": "Product Weight",
+     "value": "3.3 pounds"
+    },
+    {
+     "name": "Screen Resolution",
+     "value": "2880 x 1864"
+    }
+   ]
+  },
+  {
+   "sku": 9369721,
+   "name": "Apple - MacBook Pro 14-inch Laptop - M5 chip Built for Apple Intelligence - 16GB Memory - 1TB SSD - Space Black",
+   "salePrice": 1999.0,
+   "regularPrice": 1999.0,
+   "manufacturer": "Apple",
+   "customerReviewAverage": 4.8,
+   "customerReviewCount": 900,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=MacBook%20Pro%2014-inch%20Laptop",
+   "image": null,
+   "details": [
+    {
+     "name": "Product Weight",
+     "value": "3.4 pounds"
+    },
+    {
+     "name": "Screen Resolution",
+     "value": "3024 x 1964"
+    },
+    {
+     "name": "Refresh Rate",
+     "value": "120 hertz"
+    }
+   ]
+  },
+  {
+   "sku": 9608160,
+   "name": "Apple - MacBook Pro 14-inch Laptop - M5 Pro chip Built for Apple Intelligence - 24GB Memory - 1TB SSD - Silver",
+   "salePrice": 2899.0,
+   "regularPrice": 2899.0,
+   "manufacturer": "Apple",
+   "customerReviewAverage": 4.9,
+   "customerReviewCount": 310,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=MacBook%20Pro%2014-inch%20Laptop",
+   "image": null,
+   "details": [
+    {
+     "name": "Product Weight",
+     "value": "3.5 pounds"
+    },
+    {
+     "name": "Screen Resolution",
+     "value": "3024 x 1964"
+    },
+    {
+     "name": "Refresh Rate",
+     "value": "120 hertz"
+    }
+   ]
+  },
+  {
+   "sku": 9385964,
+   "name": "Apple - MacBook Pro 16-inch Laptop - M5 Pro chip Built for Apple Intelligence - 24GB Memory - 1TB SSD - Space Black",
+   "salePrice": 2999.0,
+   "regularPrice": 2999.0,
+   "manufacturer": "Apple",
+   "customerReviewAverage": 4.9,
+   "customerReviewCount": 260,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=MacBook%20Pro%2016-inch%20Laptop",
+   "image": null,
+   "details": [
+    {
+     "name": "Product Weight",
+     "value": "4.7 pounds"
+    },
+    {
+     "name": "Screen Resolution",
+     "value": "3456 x 2234"
+    },
+    {
+     "name": "Refresh Rate",
+     "value": "120 hertz"
+    }
+   ]
+  },
+  {
+   "sku": 9706907,
+   "name": "ASUS - ProArt P16 16\" 4K OLED Touch Laptop - AMD Ryzen AI 9 HX 370 - 32GB Memory - NVIDIA GeForce RTX 5070 8GB - 2TB SSD - Nano Black",
+   "salePrice": 2799.99,
+   "regularPrice": 2799.99,
+   "manufacturer": "ASUS",
+   "customerReviewAverage": 4.6,
+   "customerReviewCount": 75,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=ProArt%20P16%2016%22%204K%20OLED%20Touch%20Laptop",
+   "image": null,
+   "details": [
+    {
+     "name": "Product Weight",
+     "value": "4.08 pounds"
+    }
+   ]
+  },
+  {
+   "sku": 9230493,
+   "name": "Acer - Nitro V 15 15.6\" FHD 165Hz Gaming Laptop - Intel Core i5-13420H - 16GB DDR5 Memory - NVIDIA GeForce RTX 5050 8GB - 512GB SSD - Obsidian Black",
+   "salePrice": 999.99,
+   "regularPrice": 999.99,
+   "manufacturer": "Acer",
+   "customerReviewAverage": 4.3,
+   "customerReviewCount": 420,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=Nitro%20V%2015%2015.6%22%20FHD%20165Hz%20Gaming%20Laptop",
+   "image": null,
+   "details": [
+    {
+     "name": "Product Weight",
+     "value": "4.6 pounds"
+    }
+   ]
+  },
+  {
+   "sku": 9818390,
+   "name": "HP - Victus 15.6\" FHD 144Hz Gaming Laptop - AMD Ryzen 7 260 - 16GB Memory - NVIDIA GeForce RTX 5050 8GB - 512GB SSD - Mica Silver",
+   "salePrice": 1049.99,
+   "regularPrice": 1049.99,
+   "manufacturer": "HP",
+   "customerReviewAverage": 4.3,
+   "customerReviewCount": 310,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=Victus%2015.6%22%20FHD%20144Hz%20Gaming%20Laptop",
+   "image": null,
+   "details": [
+    {
+     "name": "Product Weight",
+     "value": "5.0 pounds"
+    }
+   ]
+  },
+  {
+   "sku": 9049048,
+   "name": "Lenovo - LOQ 15.6\" FHD 144Hz Gaming Laptop - Intel Core i7-13650HX - 16GB DDR5 Memory - NVIDIA GeForce RTX 5060 8GB - 1TB SSD - Luna Grey",
+   "salePrice": 1149.99,
+   "regularPrice": 1149.99,
+   "manufacturer": "Lenovo",
+   "customerReviewAverage": 4.5,
+   "customerReviewCount": 1300,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=LOQ%2015.6%22%20FHD%20144Hz%20Gaming%20Laptop",
+   "image": null,
+   "details": [
+    {
+     "name": "Product Weight",
+     "value": "5.3 pounds"
+    }
+   ]
+  },
+  {
+   "sku": 9526470,
+   "name": "Lenovo - Legion 5 15.1\" 2.5K OLED 165Hz Gaming Laptop - AMD Ryzen 7 260 - 16GB DDR5 Memory - NVIDIA GeForce RTX 5060 8GB - 1TB SSD - Luna Grey",
+   "salePrice": 1249.99,
+   "regularPrice": 1249.99,
+   "manufacturer": "Lenovo",
+   "customerReviewAverage": 4.7,
+   "customerReviewCount": 560,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=Legion%205%2015.1%22%202.5K%20OLED%20165Hz%20Gaming%20Laptop",
+   "image": null,
+   "details": [
+    {
+     "name": "Product Weight",
+     "value": "4.6 pounds"
+    },
+    {
+     "name": "Display Type",
+     "value": "OLED"
+    }
+   ]
+  },
+  {
+   "sku": 9026592,
+   "name": "MSI - Katana 15 HX 15.6\" QHD 165Hz Gaming Laptop - Intel Core i7-14650HX - 16GB DDR5 Memory - NVIDIA GeForce RTX 5060 8GB - 1TB SSD - Black",
+   "salePrice": 1199.99,
+   "regularPrice": 1199.99,
+   "manufacturer": "MSI",
+   "customerReviewAverage": 4.2,
+   "customerReviewCount": 240,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=Katana%2015%20HX%2015.6%22%20QHD%20165Hz%20Gaming%20Laptop",
+   "image": null,
+   "details": [
+    {
+     "name": "Product Weight",
+     "value": "5.07 pounds"
+    }
+   ]
+  },
+  {
+   "sku": 9606203,
+   "name": "Gigabyte - Gaming A16 16\" WUXGA 165Hz Gaming Laptop - Intel Core 7 240H - 16GB DDR5 Memory - NVIDIA GeForce RTX 5070 8GB - 1TB SSD - Black",
+   "salePrice": 1399.99,
+   "regularPrice": 1399.99,
+   "manufacturer": "Gigabyte",
+   "customerReviewAverage": 4.3,
+   "customerReviewCount": 130,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=Gaming%20A16%2016%22%20WUXGA%20165Hz%20Gaming%20Laptop",
+   "image": null,
+   "details": [
+    {
+     "name": "Product Weight",
+     "value": "4.9 pounds"
+    }
+   ]
+  },
+  {
+   "sku": 9702377,
+   "name": "ASUS - TUF Gaming A16 16\" FHD+ 165Hz Gaming Laptop - AMD Ryzen 7 260 - 16GB DDR5 Memory - NVIDIA GeForce RTX 5070 8GB - 1TB SSD - Jaeger Gray",
+   "salePrice": 1499.99,
+   "regularPrice": 1499.99,
+   "manufacturer": "ASUS",
+   "customerReviewAverage": 4.5,
+   "customerReviewCount": 690,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=TUF%20Gaming%20A16%2016%22%20FHD%2B%20165Hz%20Gaming%20Laptop",
+   "image": null,
+   "details": [
+    {
+     "name": "Product Weight",
+     "value": "4.85 pounds"
+    }
+   ]
+  },
+  {
+   "sku": 9536020,
+   "name": "Lenovo - Legion 5i 16\" WQXGA OLED 165Hz Gaming Laptop - Intel Core Ultra 9 275HX - 32GB DDR5 Memory - NVIDIA GeForce RTX 5070 8GB - 1TB SSD - Luna Grey",
+   "salePrice": 1899.99,
+   "regularPrice": 1899.99,
+   "manufacturer": "Lenovo",
+   "customerReviewAverage": 4.7,
+   "customerReviewCount": 280,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=Legion%205i%2016%22%20WQXGA%20OLED%20165Hz%20Gaming%20Laptop",
+   "image": null,
+   "details": [
+    {
+     "name": "Product Weight",
+     "value": "5.2 pounds"
+    },
+    {
+     "name": "Display Type",
+     "value": "OLED"
+    }
+   ]
+  },
+  {
+   "sku": 9538348,
+   "name": "ASUS - ROG Zephyrus G14 14\" 3K OLED 120Hz Gaming Laptop - AMD Ryzen AI 9 HX 370 - 32GB Memory - NVIDIA GeForce RTX 5070 8GB - 1TB SSD - Eclipse Gray",
+   "salePrice": 2199.99,
+   "regularPrice": 2199.99,
+   "manufacturer": "ASUS",
+   "customerReviewAverage": 4.6,
+   "customerReviewCount": 340,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=ROG%20Zephyrus%20G14%2014%22%203K%20OLED%20120Hz%20Gaming%20Laptop",
+   "image": null,
+   "details": [
+    {
+     "name": "Product Weight",
+     "value": "3.31 pounds"
+    }
+   ]
+  },
+  {
+   "sku": 9614990,
+   "name": "ASUS - ROG Strix G16 16\" 2.5K 240Hz Gaming Laptop - Intel Core Ultra 9 275HX - 32GB DDR5 Memory - NVIDIA GeForce RTX 5070 Ti 12GB - 1TB SSD - Eclipse Gray",
+   "salePrice": 2399.99,
+   "regularPrice": 2399.99,
+   "manufacturer": "ASUS",
+   "customerReviewAverage": 4.6,
+   "customerReviewCount": 210,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=ROG%20Strix%20G16%2016%22%202.5K%20240Hz%20Gaming%20Laptop",
+   "image": null,
+   "details": [
+    {
+     "name": "Product Weight",
+     "value": "5.5 pounds"
+    }
+   ]
+  },
+  {
+   "sku": 9718698,
+   "name": "Razer - Blade 14 14\" 3K OLED 120Hz Gaming Laptop - AMD Ryzen AI 9 365 - 32GB Memory - NVIDIA GeForce RTX 5070 8GB - 1TB SSD - Black",
+   "salePrice": 2699.99,
+   "regularPrice": 2699.99,
+   "manufacturer": "Razer",
+   "customerReviewAverage": 4.5,
+   "customerReviewCount": 90,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=Blade%2014%2014%22%203K%20OLED%20120Hz%20Gaming%20Laptop",
+   "image": null,
+   "details": [
+    {
+     "name": "Product Weight",
+     "value": "3.53 pounds"
+    }
+   ]
+  },
+  {
+   "sku": 9158447,
+   "name": "Lenovo - Legion Pro 7i 16\" WQXGA OLED 240Hz Gaming Laptop - Intel Core Ultra 9 275HX - 32GB DDR5 Memory - NVIDIA GeForce RTX 5080 16GB - 2TB SSD - Eclipse Black",
+   "salePrice": 3299.99,
+   "regularPrice": 3299.99,
+   "manufacturer": "Lenovo",
+   "customerReviewAverage": 4.7,
+   "customerReviewCount": 160,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=Legion%20Pro%207i%2016%22%20WQXGA%20OLED%20240Hz%20Gaming%20Laptop",
+   "image": null,
+   "details": [
+    {
+     "name": "Product Weight",
+     "value": "5.9 pounds"
+    },
+    {
+     "name": "Display Type",
+     "value": "OLED"
+    }
+   ]
+  },
+  {
+   "sku": 9730822,
+   "name": "Alienware - 18 Area-51 18\" WQXGA 300Hz Gaming Laptop - Intel Core Ultra 9 275HX - 32GB DDR5 Memory - NVIDIA GeForce RTX 5080 16GB - 2TB SSD - Liquid Teal",
+   "salePrice": 3699.99,
+   "regularPrice": 3699.99,
+   "manufacturer": "Alienware",
+   "customerReviewAverage": 4.4,
+   "customerReviewCount": 70,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=18%20Area-51%2018%22%20WQXGA%20300Hz%20Gaming%20Laptop",
+   "image": null,
+   "details": [
+    {
+     "name": "Product Weight",
+     "value": "9.5 pounds"
+    }
+   ]
+  },
+  {
+   "sku": 9497151,
+   "name": "MSI - Raider 18 HX 18\" UHD+ 120Hz Gaming Laptop - Intel Core Ultra 9 275HX - 64GB DDR5 Memory - NVIDIA GeForce RTX 5090 24GB - 2TB SSD - Black",
+   "salePrice": 5299.99,
+   "regularPrice": 5299.99,
+   "manufacturer": "MSI",
+   "customerReviewAverage": 4.3,
+   "customerReviewCount": 45,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=Raider%2018%20HX%2018%22%20UHD%2B%20120Hz%20Gaming%20Laptop",
+   "image": null,
+   "details": [
+    {
+     "name": "Product Weight",
+     "value": "7.94 pounds"
+    }
+   ]
+  },
+  {
+   "sku": 9599808,
+   "name": "HP - 14\" HD Laptop - Intel Celeron N4500 - 4GB Memory - 64GB eMMC - Snowflake White",
+   "salePrice": 229.99,
+   "regularPrice": 229.99,
+   "manufacturer": "HP",
+   "customerReviewAverage": 3.9,
+   "customerReviewCount": 4100,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=14%22%20HD%20Laptop",
+   "image": null,
+   "details": [
+    {
+     "name": "Product Weight",
+     "value": "3.24 pounds"
+    }
+   ]
+  },
+  {
+   "sku": 9855687,
+   "name": "Lenovo - IdeaPad Slim 3 Chromebook 14\" FHD Laptop - Intel N200 - 8GB Memory - 128GB eMMC - Abyss Blue",
+   "salePrice": 329.99,
+   "regularPrice": 329.99,
+   "manufacturer": "Lenovo",
+   "customerReviewAverage": 4.3,
+   "customerReviewCount": 870,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=IdeaPad%20Slim%203%20Chromebook%2014%22%20FHD%20Laptop",
+   "image": null,
+   "details": [
+    {
+     "name": "Product Weight",
+     "value": "2.84 pounds"
+    }
+   ]
+  },
+  {
+   "sku": 9873264,
+   "name": "Acer - Aspire Go 15 15.6\" FHD Laptop - Intel Core i3-N305 - 8GB Memory - 512GB SSD - Pure Silver",
+   "salePrice": 399.99,
+   "regularPrice": 399.99,
+   "manufacturer": "Acer",
+   "customerReviewAverage": 4.1,
+   "customerReviewCount": 1200,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=Aspire%20Go%2015%2015.6%22%20FHD%20Laptop",
+   "image": null,
+   "details": [
+    {
+     "name": "Product Weight",
+     "value": "3.75 pounds"
+    }
+   ]
+  },
+  {
+   "sku": 9130206,
+   "name": "Dell - 15 15.6\" FHD 120Hz Laptop - Intel Core i5-1334U - 16GB Memory - 512GB SSD - Carbon Black",
+   "salePrice": 579.99,
+   "regularPrice": 579.99,
+   "manufacturer": "Dell",
+   "customerReviewAverage": 4.3,
+   "customerReviewCount": 1400,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=15%2015.6%22%20FHD%20120Hz%20Laptop",
+   "image": null,
+   "details": [
+    {
+     "name": "Product Weight",
+     "value": "3.65 pounds"
+    }
+   ]
+  },
+  {
+   "sku": 9378070,
+   "name": "ASUS - Vivobook 16 16\" WUXGA Laptop - AMD Ryzen 5 7530U - 16GB Memory - 512GB SSD - Cool Silver",
+   "salePrice": 549.99,
+   "regularPrice": 549.99,
+   "manufacturer": "ASUS",
+   "customerReviewAverage": 4.3,
+   "customerReviewCount": 760,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=Vivobook%2016%2016%22%20WUXGA%20Laptop",
+   "image": null,
+   "details": [
+    {
+     "name": "Product Weight",
+     "value": "4.0 pounds"
+    }
+   ]
+  },
+  {
+   "sku": 9766623,
+   "name": "Lenovo - IdeaPad Slim 3 15.3\" WUXGA Laptop - Intel Core i5-13420H - 16GB Memory - 512GB SSD - Luna Grey",
+   "salePrice": 629.99,
+   "regularPrice": 629.99,
+   "manufacturer": "Lenovo",
+   "customerReviewAverage": 4.4,
+   "customerReviewCount": 520,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=IdeaPad%20Slim%203%2015.3%22%20WUXGA%20Laptop",
+   "image": null,
+   "details": [
+    {
+     "name": "Product Weight",
+     "value": "3.53 pounds"
+    }
+   ]
+  },
+  {
+   "sku": 9946681,
+   "name": "HP - OmniBook 5 14\" 2K OLED Laptop - Snapdragon X Plus - 16GB Memory - 512GB SSD - Glacier Silver",
+   "salePrice": 799.99,
+   "regularPrice": 799.99,
+   "manufacturer": "HP",
+   "customerReviewAverage": 4.3,
+   "customerReviewCount": 340,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=OmniBook%205%2014%22%202K%20OLED%20Laptop",
+   "image": null,
+   "details": [
+    {
+     "name": "Product Weight",
+     "value": "2.9 pounds"
+    },
+    {
+     "name": "Display Type",
+     "value": "OLED"
+    }
+   ]
+  },
+  {
+   "sku": 9802160,
+   "name": "Acer - Swift Go 14 14\" 2.8K OLED Laptop - Intel Core Ultra 5 125H - 16GB Memory - 512GB SSD - Pure Silver",
+   "salePrice": 749.99,
+   "regularPrice": 749.99,
+   "manufacturer": "Acer",
+   "customerReviewAverage": 4.4,
+   "customerReviewCount": 610,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=Swift%20Go%2014%2014%22%202.8K%20OLED%20Laptop",
+   "image": null,
+   "details": [
+    {
+     "name": "Product Weight",
+     "value": "2.87 pounds"
+    },
+    {
+     "name": "Display Type",
+     "value": "OLED"
+    }
+   ]
+  },
+  {
+   "sku": 9710190,
+   "name": "Lenovo - IdeaPad Slim 5 16\" WUXGA Laptop - AMD Ryzen AI 5 340 - 16GB Memory - 512GB SSD - Cosmic Blue",
+   "salePrice": 799.99,
+   "regularPrice": 799.99,
+   "manufacturer": "Lenovo",
+   "customerReviewAverage": 4.5,
+   "customerReviewCount": 230,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=IdeaPad%20Slim%205%2016%22%20WUXGA%20Laptop",
+   "image": null,
+   "details": [
+    {
+     "name": "Product Weight",
+     "value": "4.0 pounds"
+    }
+   ]
+  },
+  {
+   "sku": 9439366,
+   "name": "Apple - MacBook Air 13-inch Laptop - M4 chip Built for Apple Intelligence - 16GB Memory - 256GB SSD - Starlight",
+   "salePrice": 999.0,
+   "regularPrice": 999.0,
+   "manufacturer": "Apple",
+   "customerReviewAverage": 4.8,
+   "customerReviewCount": 5200,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=MacBook%20Air%2013-inch%20Laptop",
+   "image": null,
+   "details": [
+    {
+     "name": "Product Weight",
+     "value": "2.7 pounds"
+    },
+    {
+     "name": "Screen Resolution",
+     "value": "2560 x 1664"
+    }
+   ]
+  },
+  {
+   "sku": 9703369,
+   "name": "Apple - MacBook Air 13-inch Laptop - M5 chip Built for Apple Intelligence - 24GB Memory - 1TB SSD - Silver",
+   "salePrice": 1699.0,
+   "regularPrice": 1699.0,
+   "manufacturer": "Apple",
+   "customerReviewAverage": 4.8,
+   "customerReviewCount": 430,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=MacBook%20Air%2013-inch%20Laptop",
+   "image": null,
+   "details": [
+    {
+     "name": "Product Weight",
+     "value": "2.7 pounds"
+    },
+    {
+     "name": "Screen Resolution",
+     "value": "2560 x 1664"
+    }
+   ]
+  },
+  {
+   "sku": 9711927,
+   "name": "Microsoft - Surface Laptop Copilot+ PC 13\" Touch-Screen - Snapdragon X Plus - 16GB Memory - 256GB SSD - Platinum",
+   "salePrice": 899.99,
+   "regularPrice": 899.99,
+   "manufacturer": "Microsoft",
+   "customerReviewAverage": 4.4,
+   "customerReviewCount": 610,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=Surface%20Laptop%20Copilot%2B%20PC%2013%22%20Touch-Screen",
+   "image": null,
+   "details": [
+    {
+     "name": "Product Weight",
+     "value": "2.7 pounds"
+    }
+   ]
+  },
+  {
+   "sku": 9717568,
+   "name": "Dell - 14 Plus 14\" 2.5K Laptop - AMD Ryzen AI 7 350 - 16GB Memory - 1TB SSD - Ice Blue",
+   "salePrice": 999.99,
+   "regularPrice": 999.99,
+   "manufacturer": "Dell",
+   "customerReviewAverage": 4.4,
+   "customerReviewCount": 150,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=14%20Plus%2014%22%202.5K%20Laptop",
+   "image": null,
+   "details": [
+    {
+     "name": "Product Weight",
+     "value": "3.4 pounds"
+    }
+   ]
+  },
+  {
+   "sku": 9530933,
+   "name": "HP - OmniBook 7 Aero 13.3\" WUXGA Laptop - AMD Ryzen AI 5 340 - 16GB Memory - 512GB SSD - Glacier Silver",
+   "salePrice": 899.99,
+   "regularPrice": 899.99,
+   "manufacturer": "HP",
+   "customerReviewAverage": 4.5,
+   "customerReviewCount": 260,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=OmniBook%207%20Aero%2013.3%22%20WUXGA%20Laptop",
+   "image": null,
+   "details": [
+    {
+     "name": "Product Weight",
+     "value": "2.18 pounds"
+    }
+   ]
+  },
+  {
+   "sku": 9548115,
+   "name": "Lenovo - Yoga 7i 2-in-1 14\" 2.8K OLED Touch Laptop - Intel Core Ultra 7 256V - 16GB Memory - 1TB SSD - Teal",
+   "salePrice": 1149.99,
+   "regularPrice": 1149.99,
+   "manufacturer": "Lenovo",
+   "customerReviewAverage": 4.5,
+   "customerReviewCount": 330,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=Yoga%207i%202-in-1%2014%22%202.8K%20OLED%20Touch%20Laptop",
+   "image": null,
+   "details": [
+    {
+     "name": "Product Weight",
+     "value": "2.84 pounds"
+    },
+    {
+     "name": "Display Type",
+     "value": "OLED"
+    }
+   ]
+  },
+  {
+   "sku": 9094551,
+   "name": "ASUS - Zenbook S 14 14\" 3K OLED Laptop - Intel Core Ultra 7 258V - 32GB Memory - 1TB SSD - Zumaia Gray",
+   "salePrice": 1499.99,
+   "regularPrice": 1499.99,
+   "manufacturer": "ASUS",
+   "customerReviewAverage": 4.6,
+   "customerReviewCount": 290,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=Zenbook%20S%2014%2014%22%203K%20OLED%20Laptop",
+   "image": null,
+   "details": [
+    {
+     "name": "Product Weight",
+     "value": "2.65 pounds"
+    }
+   ]
+  },
+  {
+   "sku": 9130110,
+   "name": "Samsung - Galaxy Book5 Pro 14\" 3K AMOLED Touch Laptop - Intel Core Ultra 7 256V - 16GB Memory - 512GB SSD - Gray",
+   "salePrice": 1449.99,
+   "regularPrice": 1449.99,
+   "manufacturer": "Samsung",
+   "customerReviewAverage": 4.5,
+   "customerReviewCount": 180,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=Galaxy%20Book5%20Pro%2014%22%203K%20AMOLED%20Touch%20Laptop",
+   "image": null,
+   "details": [
+    {
+     "name": "Product Weight",
+     "value": "2.71 pounds"
+    },
+    {
+     "name": "Display Type",
+     "value": "OLED"
+    }
+   ]
+  },
+  {
+   "sku": 9309582,
+   "name": "Lenovo - ThinkPad X1 Carbon Gen 13 14\" 2.8K OLED Laptop - Intel Core Ultra 7 355 - 32GB Memory - 1TB SSD - Black",
+   "salePrice": 2199.99,
+   "regularPrice": 2199.99,
+   "manufacturer": "Lenovo",
+   "customerReviewAverage": 4.6,
+   "customerReviewCount": 60,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=ThinkPad%20X1%20Carbon%20Gen%2013%2014%22%202.8K%20OLED%20Laptop",
+   "image": null,
+   "details": [
+    {
+     "name": "Product Weight",
+     "value": "2.18 pounds"
+    },
+    {
+     "name": "Display Type",
+     "value": "OLED"
+    }
+   ]
+  },
+  {
+   "sku": 9642568,
+   "name": "Dell - XPS 13 13.4\" FHD+ Laptop - Snapdragon X Elite - 16GB Memory - 512GB SSD - Platinum",
+   "salePrice": 1099.99,
+   "regularPrice": 1099.99,
+   "manufacturer": "Dell",
+   "customerReviewAverage": 4.3,
+   "customerReviewCount": 240,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=XPS%2013%2013.4%22%20FHD%2B%20Laptop",
+   "image": null,
+   "details": [
+    {
+     "name": "Product Weight",
+     "value": "2.6 pounds"
+    }
+   ]
+  },
+  {
+   "sku": 9971118,
+   "name": "HP - OmniBook Ultra 14\" 3K OLED Laptop - Snapdragon X2 Elite - 32GB Memory - 1TB SSD - Eclipse Gray",
+   "salePrice": 1599.99,
+   "regularPrice": 1599.99,
+   "manufacturer": "HP",
+   "customerReviewAverage": 4.4,
+   "customerReviewCount": 50,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=OmniBook%20Ultra%2014%22%203K%20OLED%20Laptop",
+   "image": null,
+   "details": [
+    {
+     "name": "Product Weight",
+     "value": "2.9 pounds"
+    },
+    {
+     "name": "Display Type",
+     "value": "OLED"
+    }
+   ]
+  },
+  {
+   "sku": 9524150,
+   "name": "Apple - MacBook Pro 14-inch Laptop - M5 chip Built for Apple Intelligence - 24GB Memory - 1TB SSD - Silver",
+   "salePrice": 2199.0,
+   "regularPrice": 2199.0,
+   "manufacturer": "Apple",
+   "customerReviewAverage": 4.8,
+   "customerReviewCount": 210,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=MacBook%20Pro%2014-inch%20Laptop",
+   "image": null,
+   "details": [
+    {
+     "name": "Product Weight",
+     "value": "3.4 pounds"
+    },
+    {
+     "name": "Screen Resolution",
+     "value": "3024 x 1964"
+    },
+    {
+     "name": "Refresh Rate",
+     "value": "120 hertz"
+    }
+   ]
+  },
+  {
+   "sku": 9271384,
+   "name": "Apple - MacBook Pro 16-inch Laptop - M4 Max chip Built for Apple Intelligence - 36GB Memory - 1TB SSD - Space Black",
+   "salePrice": 3999.0,
+   "regularPrice": 3999.0,
+   "manufacturer": "Apple",
+   "customerReviewAverage": 4.9,
+   "customerReviewCount": 380,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=MacBook%20Pro%2016-inch%20Laptop",
+   "image": null,
+   "details": [
+    {
+     "name": "Product Weight",
+     "value": "4.7 pounds"
+    },
+    {
+     "name": "Screen Resolution",
+     "value": "3456 x 2234"
+    },
+    {
+     "name": "Refresh Rate",
+     "value": "120 hertz"
+    }
+   ]
+  },
+  {
+   "sku": 9161165,
+   "name": "ASUS - ProArt PX13 13.3\" 3K OLED Touch 2-in-1 Laptop - AMD Ryzen AI 9 HX 370 - 32GB Memory - NVIDIA GeForce RTX 5050 8GB - 1TB SSD - Nano Black",
+   "salePrice": 1999.99,
+   "regularPrice": 1999.99,
+   "manufacturer": "ASUS",
+   "customerReviewAverage": 4.5,
+   "customerReviewCount": 90,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=ProArt%20PX13%2013.3%22%203K%20OLED%20Touch%202-in-1%20Laptop",
+   "image": null,
+   "details": [
+    {
+     "name": "Product Weight",
+     "value": "2.98 pounds"
+    }
+   ]
+  },
+  {
+   "sku": 9814359,
+   "name": "Dell - 16 Premium 16\" 4K OLED Touch Laptop - Intel Core Ultra 9 285H - 32GB Memory - NVIDIA GeForce RTX 5070 8GB - 1TB SSD - Graphite",
+   "salePrice": 2699.99,
+   "regularPrice": 2699.99,
+   "manufacturer": "Dell",
+   "customerReviewAverage": 4.4,
+   "customerReviewCount": 70,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=16%20Premium%2016%22%204K%20OLED%20Touch%20Laptop",
+   "image": null,
+   "details": [
+    {
+     "name": "Product Weight",
+     "value": "4.65 pounds"
+    }
+   ]
+  },
+  {
+   "sku": 9515935,
+   "name": "Microsoft - Surface Laptop Studio 2 14.4\" Touch-Screen - Intel Core i7-13700H - 32GB Memory - NVIDIA GeForce RTX 4060 8GB - 1TB SSD - Platinum",
+   "salePrice": 2499.99,
+   "regularPrice": 2499.99,
+   "manufacturer": "Microsoft",
+   "customerReviewAverage": 4.4,
+   "customerReviewCount": 160,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=Surface%20Laptop%20Studio%202%2014.4%22%20Touch-Screen",
+   "image": null,
+   "details": [
+    {
+     "name": "Product Weight",
+     "value": "4.18 pounds"
+    }
+   ]
+  },
+  {
+   "sku": 9488416,
+   "name": "ASUS - TUF Gaming F16 16\" FHD+ 165Hz Gaming Laptop - Intel Core i5-13450HX - 16GB DDR5 Memory - NVIDIA GeForce RTX 5050 8GB - 512GB SSD - Mecha Gray",
+   "salePrice": 1049.99,
+   "regularPrice": 1049.99,
+   "manufacturer": "ASUS",
+   "customerReviewAverage": 4.3,
+   "customerReviewCount": 280,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=TUF%20Gaming%20F16%2016%22%20FHD%2B%20165Hz%20Gaming%20Laptop",
+   "image": null,
+   "details": [
+    {
+     "name": "Product Weight",
+     "value": "4.85 pounds"
+    }
+   ]
+  },
+  {
+   "sku": 9747405,
+   "name": "Acer - Nitro V 16 16\" WUXGA 180Hz Gaming Laptop - AMD Ryzen 7 8845HS - 16GB DDR5 Memory - NVIDIA GeForce RTX 5060 8GB - 1TB SSD - Obsidian Black",
+   "salePrice": 1199.99,
+   "regularPrice": 1199.99,
+   "manufacturer": "Acer",
+   "customerReviewAverage": 4.4,
+   "customerReviewCount": 210,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=Nitro%20V%2016%2016%22%20WUXGA%20180Hz%20Gaming%20Laptop",
+   "image": null,
+   "details": [
+    {
+     "name": "Product Weight",
+     "value": "5.07 pounds"
+    }
+   ]
+  },
+  {
+   "sku": 9800598,
+   "name": "Dell - 16 Gaming 16\" QHD+ 240Hz Gaming Laptop - Intel Core i7-14650HX - 16GB DDR5 Memory - NVIDIA GeForce RTX 5060 8GB - 1TB SSD - Dark Shadow Gray",
+   "salePrice": 1299.99,
+   "regularPrice": 1299.99,
+   "manufacturer": "Dell",
+   "customerReviewAverage": 4.2,
+   "customerReviewCount": 120,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=16%20Gaming%2016%22%20QHD%2B%20240Hz%20Gaming%20Laptop",
+   "image": null,
+   "details": [
+    {
+     "name": "Product Weight",
+     "value": "5.9 pounds"
+    }
+   ]
+  },
+  {
+   "sku": 9290444,
+   "name": "HP - OMEN 16\" WQXGA 240Hz Gaming Laptop - AMD Ryzen AI 7 350 - 32GB DDR5 Memory - NVIDIA GeForce RTX 5070 8GB - 1TB SSD - Shadow Black",
+   "salePrice": 1699.99,
+   "regularPrice": 1699.99,
+   "manufacturer": "HP",
+   "customerReviewAverage": 4.4,
+   "customerReviewCount": 150,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=OMEN%2016%22%20WQXGA%20240Hz%20Gaming%20Laptop",
+   "image": null,
+   "details": [
+    {
+     "name": "Product Weight",
+     "value": "5.4 pounds"
+    }
+   ]
+  },
+  {
+   "sku": 9646278,
+   "name": "MSI - Vector 16 HX 16\" QHD+ 240Hz Gaming Laptop - Intel Core i7-14650HX - 32GB DDR5 Memory - NVIDIA GeForce RTX 5070 Ti 12GB - 1TB SSD - Cosmos Gray",
+   "salePrice": 2099.99,
+   "regularPrice": 2099.99,
+   "manufacturer": "MSI",
+   "customerReviewAverage": 4.3,
+   "customerReviewCount": 90,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=Vector%2016%20HX%2016%22%20QHD%2B%20240Hz%20Gaming%20Laptop",
+   "image": null,
+   "details": [
+    {
+     "name": "Product Weight",
+     "value": "5.95 pounds"
+    }
+   ]
+  },
+  {
+   "sku": 9051646,
+   "name": "ASUS - ROG Zephyrus G16 16\" 2.5K OLED 240Hz Gaming Laptop - Intel Core Ultra 9 285H - 32GB Memory - NVIDIA GeForce RTX 5070 Ti 12GB - 1TB SSD - Eclipse Gray",
+   "salePrice": 2799.99,
+   "regularPrice": 2799.99,
+   "manufacturer": "ASUS",
+   "customerReviewAverage": 4.6,
+   "customerReviewCount": 140,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=ROG%20Zephyrus%20G16%2016%22%202.5K%20OLED%20240Hz%20Gaming%20Laptop",
+   "image": null,
+   "details": [
+    {
+     "name": "Product Weight",
+     "value": "4.3 pounds"
+    },
+    {
+     "name": "Display Type",
+     "value": "OLED"
+    }
+   ]
+  },
+  {
+   "sku": 9849277,
+   "name": "Lenovo - Legion Pro 5i 16\" WQXGA OLED 240Hz Gaming Laptop - Intel Core Ultra 9 275HX - 32GB DDR5 Memory - NVIDIA GeForce RTX 5070 Ti 12GB - 1TB SSD - Eclipse Black",
+   "salePrice": 2499.99,
+   "regularPrice": 2499.99,
+   "manufacturer": "Lenovo",
+   "customerReviewAverage": 4.7,
+   "customerReviewCount": 200,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=Legion%20Pro%205i%2016%22%20WQXGA%20OLED%20240Hz%20Gaming%20Laptop",
+   "image": null,
+   "details": [
+    {
+     "name": "Product Weight",
+     "value": "5.6 pounds"
+    },
+    {
+     "name": "Display Type",
+     "value": "OLED"
+    }
+   ]
+  },
+  {
+   "sku": 9685874,
+   "name": "Razer - Blade 16 16\" QHD+ OLED 240Hz Gaming Laptop - AMD Ryzen AI 9 HX 370 - 32GB Memory - NVIDIA GeForce RTX 5080 16GB - 2TB SSD - Black",
+   "salePrice": 3999.99,
+   "regularPrice": 3999.99,
+   "manufacturer": "Razer",
+   "customerReviewAverage": 4.4,
+   "customerReviewCount": 60,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=Blade%2016%2016%22%20QHD%2B%20OLED%20240Hz%20Gaming%20Laptop",
+   "image": null,
+   "details": [
+    {
+     "name": "Product Weight",
+     "value": "4.71 pounds"
+    },
+    {
+     "name": "Display Type",
+     "value": "OLED"
+    }
+   ]
+  },
+  {
+   "sku": 9385765,
+   "name": "ASUS - ROG Strix SCAR 18 18\" 2.5K 240Hz Gaming Laptop - Intel Core Ultra 9 275HX - 64GB DDR5 Memory - NVIDIA GeForce RTX 5090 24GB - 4TB SSD - Off Black",
+   "salePrice": 5999.99,
+   "regularPrice": 5999.99,
+   "manufacturer": "ASUS",
+   "customerReviewAverage": 4.5,
+   "customerReviewCount": 40,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=ROG%20Strix%20SCAR%2018%2018%22%202.5K%20240Hz%20Gaming%20Laptop",
+   "image": null,
+   "details": [
+    {
+     "name": "Product Weight",
+     "value": "7.05 pounds"
+    }
+   ]
+  }
+ ]
+}

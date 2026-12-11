@@ -1,0 +1,254 @@
+{
+ "category": "case",
+ "note": "Products in Best Buy title format, December 2026 prices.",
+ "fetched_at": "2026-12",
+ "products": [
+  {
+   "sku": 9717639,
+   "name": "Cooler Master - MasterBox Q300L Micro ATX Mini-Tower Case - Black",
+   "salePrice": 49.99,
+   "regularPrice": 49.99,
+   "manufacturer": "Cooler Master",
+   "customerReviewAverage": 4.5,
+   "customerReviewCount": 2100,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=MasterBox%20Q300L%20Micro%20ATX%20Mini-Tower%20Case",
+   "image": null,
+   "details": [
+    {
+     "name": "Maximum Graphics Card Length",
+     "value": "360 millimeters"
+    }
+   ]
+  },
+  {
+   "sku": 9795077,
+   "name": "Montech - AIR 903 MAX ATX Mid-Tower Case - Black",
+   "salePrice": 79.99,
+   "regularPrice": 79.99,
+   "manufacturer": "Montech",
+   "customerReviewAverage": 4.7,
+   "customerReviewCount": 540,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=AIR%20903%20MAX%20ATX%20Mid-Tower%20Case",
+   "image": null,
+   "details": [
+    {
+     "name": "Maximum Graphics Card Length",
+     "value": "400 millimeters"
+    }
+   ]
+  },
+  {
+   "sku": 9803571,
+   "name": "Corsair - 3000D AIRFLOW ATX Mid-Tower Case - Black",
+   "salePrice": 89.99,
+   "regularPrice": 89.99,
+   "manufacturer": "Corsair",
+   "customerReviewAverage": 4.6,
+   "customerReviewCount": 720,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=3000D%20AIRFLOW%20ATX%20Mid-Tower%20Case",
+   "image": null,
+   "details": [
+    {
+     "name": "Maximum Graphics Card Length",
+     "value": "360 millimeters"
+    }
+   ]
+  },
+  {
+   "sku": 9139902,
+   "name": "NZXT - H5 Flow (2024) ATX Mid-Tower Case with Tempered Glass - Black",
+   "salePrice": 94.99,
+   "regularPrice": 94.99,
+   "manufacturer": "NZXT",
+   "customerReviewAverage": 4.7,
+   "customerReviewCount": 1300,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=H5%20Flow%20%282024%29%20ATX%20Mid-Tower%20Case%20with%20Tempered%20Glass",
+   "image": null,
+   "details": [
+    {
+     "name": "Maximum Graphics Card Length",
+     "value": "365 millimeters"
+    }
+   ]
+  },
+  {
+   "sku": 9416349,
+   "name": "Lian Li - Lancool 216 ATX Mid-Tower Case - Black",
+   "salePrice": 99.99,
+   "regularPrice": 99.99,
+   "manufacturer": "Lian Li",
+   "customerReviewAverage": 4.8,
+   "customerReviewCount": 880,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=Lancool%20216%20ATX%20Mid-Tower%20Case",
+   "image": null,
+   "details": [
+    {
+     "name": "Maximum Graphics Card Length",
+     "value": "392 millimeters"
+    }
+   ]
+  },
+  {
+   "sku": 9784612,
+   "name": "Corsair - 4000D AIRFLOW ATX Mid-Tower Case - Black",
+   "salePrice": 104.99,
+   "regularPrice": 104.99,
+   "manufacturer": "Corsair",
+   "customerReviewAverage": 4.8,
+   "customerReviewCount": 2900,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=4000D%20AIRFLOW%20ATX%20Mid-Tower%20Case",
+   "image": null,
+   "details": [
+    {
+     "name": "Maximum Graphics Card Length",
+     "value": "360 millimeters"
+    }
+   ]
+  },
+  {
+   "sku": 9004923,
+   "name": "Fractal Design - North ATX Mid-Tower Case - Charcoal Black",
+   "salePrice": 139.99,
+   "regularPrice": 139.99,
+   "manufacturer": "Fractal Design",
+   "customerReviewAverage": 4.8,
+   "customerReviewCount": 610,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=North%20ATX%20Mid-Tower%20Case",
+   "image": null,
+   "details": []
+  },
+  {
+   "sku": 9102336,
+   "name": "Cooler Master - MasterBox NR200P Mini ITX Case with Tempered Glass - Black",
+   "salePrice": 99.99,
+   "regularPrice": 99.99,
+   "manufacturer": "Cooler Master",
+   "customerReviewAverage": 4.7,
+   "customerReviewCount": 950,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=MasterBox%20NR200P%20Mini%20ITX%20Case%20with%20Tempered%20Glass",
+   "image": null,
+   "details": [
+    {
+     "name": "Maximum Graphics Card Length",
+     "value": "330 millimeters"
+    }
+   ]
+  },
+  {
+   "sku": 9390717,
+   "name": "Thermaltake - Versa H17 Micro ATX Mini-Tower Case - Black",
+   "salePrice": 44.99,
+   "regularPrice": 44.99,
+   "manufacturer": "Thermaltake",
+   "customerReviewAverage": 4.4,
+   "customerReviewCount": 1600,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=Versa%20H17%20Micro%20ATX%20Mini-Tower%20Case",
+   "image": null,
+   "details": [
+    {
+     "name": "Maximum Graphics Card Length",
+     "value": "350 millimeters"
+    }
+   ]
+  },
+  {
+   "sku": 9862880,
+   "name": "Phanteks - XT PRO ULTRA ATX Mid-Tower Case - Black",
+   "salePrice": 79.99,
+   "regularPrice": 79.99,
+   "manufacturer": "Phanteks",
+   "customerReviewAverage": 4.6,
+   "customerReviewCount": 380,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=XT%20PRO%20ULTRA%20ATX%20Mid-Tower%20Case",
+   "image": null,
+   "details": [
+    {
+     "name": "Maximum Graphics Card Length",
+     "value": "415 millimeters"
+    }
+   ]
+  },
+  {
+   "sku": 9958379,
+   "name": "NZXT - H6 Flow ATX Mid-Tower Case with Tempered Glass - White",
+   "salePrice": 119.99,
+   "regularPrice": 119.99,
+   "manufacturer": "NZXT",
+   "customerReviewAverage": 4.7,
+   "customerReviewCount": 540,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=H6%20Flow%20ATX%20Mid-Tower%20Case%20with%20Tempered%20Glass",
+   "image": null,
+   "details": [
+    {
+     "name": "Maximum Graphics Card Length",
+     "value": "365 millimeters"
+    }
+   ]
+  },
+  {
+   "sku": 9261373,
+   "name": "Lian Li - O11 Dynamic EVO ATX Mid-Tower Case - Black",
+   "salePrice": 159.99,
+   "regularPrice": 159.99,
+   "manufacturer": "Lian Li",
+   "customerReviewAverage": 4.8,
+   "customerReviewCount": 720,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=O11%20Dynamic%20EVO%20ATX%20Mid-Tower%20Case",
+   "image": null,
+   "details": [
+    {
+     "name": "Maximum Graphics Card Length",
+     "value": "426 millimeters"
+    }
+   ]
+  },
+  {
+   "sku": 9319145,
+   "name": "Fractal Design - Pop Mini Air Micro ATX Mini-Tower Case - Black",
+   "salePrice": 79.99,
+   "regularPrice": 79.99,
+   "manufacturer": "Fractal Design",
+   "customerReviewAverage": 4.6,
+   "customerReviewCount": 290,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=Pop%20Mini%20Air%20Micro%20ATX%20Mini-Tower%20Case",
+   "image": null,
+   "details": [
+    {
+     "name": "Maximum Graphics Card Length",
+     "value": "405 millimeters"
+    }
+   ]
+  },
+  {
+   "sku": 9418981,
+   "name": "Fractal Design - Terra Mini ITX Case - Jade",
+   "salePrice": 179.99,
+   "regularPrice": 179.99,
+   "manufacturer": "Fractal Design",
+   "customerReviewAverage": 4.6,
+   "customerReviewCount": 130,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=Terra%20Mini%20ITX%20Case",
+   "image": null,
+   "details": [
+    {
+     "name": "Maximum Graphics Card Length",
+     "value": "322 millimeters"
+    }
+   ]
+  }
+ ]
+}

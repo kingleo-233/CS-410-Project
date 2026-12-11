@@ -1,0 +1,98 @@
+{
+ "category": "keyboard_mouse",
+ "note": "Products in Best Buy title format, December 2026 prices.",
+ "fetched_at": "2026-12",
+ "products": [
+  {
+   "sku": 9076430,
+   "name": "Logitech - MK270 Full-size Wireless Keyboard and Mouse Combo - Black",
+   "salePrice": 24.99,
+   "regularPrice": 24.99,
+   "manufacturer": "Logitech",
+   "customerReviewAverage": 4.6,
+   "customerReviewCount": 9800,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=MK270%20Full-size%20Wireless%20Keyboard%20and%20Mouse%20Combo",
+   "image": null,
+   "details": []
+  },
+  {
+   "sku": 9042721,
+   "name": "Microsoft - Wireless Desktop 900 Keyboard and Mouse Combo - Black",
+   "salePrice": 39.99,
+   "regularPrice": 39.99,
+   "manufacturer": "Microsoft",
+   "customerReviewAverage": 4.4,
+   "customerReviewCount": 2100,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=Wireless%20Desktop%20900%20Keyboard%20and%20Mouse%20Combo",
+   "image": null,
+   "details": []
+  },
+  {
+   "sku": 9583131,
+   "name": "Amazon Basics - Wired Keyboard and Mouse Combo - Black",
+   "salePrice": 19.99,
+   "regularPrice": 19.99,
+   "manufacturer": "Amazon Basics",
+   "customerReviewAverage": 4.5,
+   "customerReviewCount": 11000,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=Wired%20Keyboard%20and%20Mouse%20Combo",
+   "image": null,
+   "details": []
+  },
+  {
+   "sku": 9476498,
+   "name": "Logitech - MK540 Advanced Full-size Wireless Keyboard and Mouse Combo - Black",
+   "salePrice": 49.99,
+   "regularPrice": 49.99,
+   "manufacturer": "Logitech",
+   "customerReviewAverage": 4.6,
+   "customerReviewCount": 3700,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=MK540%20Advanced%20Full-size%20Wireless%20Keyboard%20and%20Mouse%20Combo",
+   "image": null,
+   "details": []
+  },
+  {
+   "sku": 9521792,
+   "name": "Logitech - MK850 Performance Full-size Wireless Keyboard and Mouse Combo - Black",
+   "salePrice": 89.99,
+   "regularPrice": 89.99,
+   "manufacturer": "Logitech",
+   "customerReviewAverage": 4.6,
+   "customerReviewCount": 1500,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=MK850%20Performance%20Full-size%20Wireless%20Keyboard%20and%20Mouse%20Combo",
+   "image": null,
+   "details": []
+  },
+  {
+   "sku": 9277482,
+   "name": "Logitech - MX Keys S Combo Full-size Wireless Keyboard and Mouse - Graphite",
+   "salePrice": 199.99,
+   "regularPrice": 199.99,
+   "manufacturer": "Logitech",
+   "customerReviewAverage": 4.7,
+   "customerReviewCount": 680,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=MX%20Keys%20S%20Combo%20Full-size%20Wireless%20Keyboard%20and%20Mouse",
+   "image": null,
+   "details": []
+  },
+  {
+   "sku": 9304301,
+   "name": "Razer - Gaming Bundle Mechanical Keyboard and Mouse Combo - Black",
+   "salePrice": 99.99,
+   "regularPrice": 99.99,
+   "manufacturer": "Razer",
+   "customerReviewAverage": 4.5,
+   "customerReviewCount": 300,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=Gaming%20Bundle%20Mechanical%20Keyboard%20and%20Mouse%20Combo",
+   "image": null,
+   "details": []
+  }
+ ]
+}

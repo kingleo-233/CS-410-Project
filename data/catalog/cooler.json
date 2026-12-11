@@ -1,0 +1,205 @@
+{
+ "category": "cooler",
+ "note": "Products in Best Buy title format, December 2026 prices.",
+ "fetched_at": "2026-12",
+ "products": [
+  {
+   "sku": 9152867,
+   "name": "Cooler Master - Hyper 212 Black Edition CPU Air Cooler - Black",
+   "salePrice": 34.99,
+   "regularPrice": 34.99,
+   "manufacturer": "Cooler Master",
+   "customerReviewAverage": 4.6,
+   "customerReviewCount": 4100,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=Hyper%20212%20Black%20Edition%20CPU%20Air%20Cooler",
+   "image": null,
+   "details": [
+    {
+     "name": "Compatible Socket(s)",
+     "value": "AM4, AM5, LGA 1700, LGA 1851"
+    }
+   ]
+  },
+  {
+   "sku": 9395114,
+   "name": "Thermalright - Peerless Assassin 120 SE Dual Tower CPU Air Cooler - Black",
+   "salePrice": 39.99,
+   "regularPrice": 39.99,
+   "manufacturer": "Thermalright",
+   "customerReviewAverage": 4.8,
+   "customerReviewCount": 2600,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=Peerless%20Assassin%20120%20SE%20Dual%20Tower%20CPU%20Air%20Cooler",
+   "image": null,
+   "details": [
+    {
+     "name": "Compatible Socket(s)",
+     "value": "AM4, AM5, LGA 1700, LGA 1851"
+    }
+   ]
+  },
+  {
+   "sku": 9548339,
+   "name": "Noctua - NH-L9a-AM5 Low Profile CPU Air Cooler",
+   "salePrice": 49.99,
+   "regularPrice": 49.99,
+   "manufacturer": "Noctua",
+   "customerReviewAverage": 4.6,
+   "customerReviewCount": 150,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=NH-L9a-AM5%20Low%20Profile%20CPU%20Air%20Cooler",
+   "image": null,
+   "details": [
+    {
+     "name": "Compatible Socket(s)",
+     "value": "AM4, AM5"
+    }
+   ]
+  },
+  {
+   "sku": 9857516,
+   "name": "ARCTIC - Liquid Freezer III 360 AIO Liquid CPU Cooler - Black",
+   "salePrice": 109.99,
+   "regularPrice": 109.99,
+   "manufacturer": "ARCTIC",
+   "customerReviewAverage": 4.8,
+   "customerReviewCount": 520,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=Liquid%20Freezer%20III%20360%20AIO%20Liquid%20CPU%20Cooler",
+   "image": null,
+   "details": [
+    {
+     "name": "Compatible Socket(s)",
+     "value": "AM4, AM5, LGA 1700, LGA 1851"
+    }
+   ]
+  },
+  {
+   "sku": 9364361,
+   "name": "Noctua - NH-D15 chromax.black Dual Tower CPU Air Cooler",
+   "salePrice": 119.99,
+   "regularPrice": 119.99,
+   "manufacturer": "Noctua",
+   "customerReviewAverage": 4.9,
+   "customerReviewCount": 1200,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=NH-D15%20chromax.black%20Dual%20Tower%20CPU%20Air%20Cooler",
+   "image": null,
+   "details": [
+    {
+     "name": "Compatible Socket(s)",
+     "value": "AM4, AM5, LGA 1700, LGA 1851"
+    }
+   ]
+  },
+  {
+   "sku": 9563668,
+   "name": "NZXT - Kraken 240 RGB 240mm AIO Liquid CPU Cooler - Black",
+   "salePrice": 129.99,
+   "regularPrice": 129.99,
+   "manufacturer": "NZXT",
+   "customerReviewAverage": 4.6,
+   "customerReviewCount": 700,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=Kraken%20240%20RGB%20240mm%20AIO%20Liquid%20CPU%20Cooler",
+   "image": null,
+   "details": [
+    {
+     "name": "Compatible Socket(s)",
+     "value": "AM4, AM5, LGA 1700"
+    }
+   ]
+  },
+  {
+   "sku": 9131858,
+   "name": "Thermalright - Assassin X 120 Refined SE CPU Air Cooler - Black",
+   "salePrice": 19.99,
+   "regularPrice": 19.99,
+   "manufacturer": "Thermalright",
+   "customerReviewAverage": 4.7,
+   "customerReviewCount": 1900,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=Assassin%20X%20120%20Refined%20SE%20CPU%20Air%20Cooler",
+   "image": null,
+   "details": [
+    {
+     "name": "Compatible Socket(s)",
+     "value": "AM4, AM5, LGA 1700, LGA 1851"
+    }
+   ]
+  },
+  {
+   "sku": 9225423,
+   "name": "DeepCool - AK400 CPU Air Cooler - Black",
+   "salePrice": 34.99,
+   "regularPrice": 34.99,
+   "manufacturer": "DeepCool",
+   "customerReviewAverage": 4.7,
+   "customerReviewCount": 1300,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=AK400%20CPU%20Air%20Cooler",
+   "image": null,
+   "details": [
+    {
+     "name": "Compatible Socket(s)",
+     "value": "AM4, AM5, LGA 1700, LGA 1851"
+    }
+   ]
+  },
+  {
+   "sku": 9309362,
+   "name": "be quiet! - Dark Rock Pro 5 Dual Tower CPU Air Cooler - Black",
+   "salePrice": 99.99,
+   "regularPrice": 99.99,
+   "manufacturer": "be quiet!",
+   "customerReviewAverage": 4.8,
+   "customerReviewCount": 340,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=Dark%20Rock%20Pro%205%20Dual%20Tower%20CPU%20Air%20Cooler",
+   "image": null,
+   "details": [
+    {
+     "name": "Compatible Socket(s)",
+     "value": "AM4, AM5, LGA 1700, LGA 1851"
+    }
+   ]
+  },
+  {
+   "sku": 9937354,
+   "name": "ARCTIC - Liquid Freezer III 240 AIO Liquid CPU Cooler - Black",
+   "salePrice": 79.99,
+   "regularPrice": 79.99,
+   "manufacturer": "ARCTIC",
+   "customerReviewAverage": 4.8,
+   "customerReviewCount": 610,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=Liquid%20Freezer%20III%20240%20AIO%20Liquid%20CPU%20Cooler",
+   "image": null,
+   "details": [
+    {
+     "name": "Compatible Socket(s)",
+     "value": "AM4, AM5, LGA 1700, LGA 1851"
+    }
+   ]
+  },
+  {
+   "sku": 9666035,
+   "name": "CORSAIR - iCUE LINK TITAN 360 RX RGB AIO Liquid CPU Cooler - Black",
+   "salePrice": 189.99,
+   "regularPrice": 189.99,
+   "manufacturer": "CORSAIR",
+   "customerReviewAverage": 4.6,
+   "customerReviewCount": 230,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=iCUE%20LINK%20TITAN%20360%20RX%20RGB%20AIO%20Liquid%20CPU%20Cooler",
+   "image": null,
+   "details": [
+    {
+     "name": "Compatible Socket(s)",
+     "value": "AM4, AM5, LGA 1700, LGA 1851"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,583 @@
+{
+ "category": "cpu",
+ "note": "Products in Best Buy title format, December 2026 prices.",
+ "fetched_at": "2026-12",
+ "products": [
+  {
+   "sku": 9784497,
+   "name": "AMD - Ryzen 5 5600 6-Core - 12-Thread 3.5 GHz (4.4 GHz Max Boost) Socket AM4 Unlocked Desktop Processor",
+   "salePrice": 119.99,
+   "regularPrice": 119.99,
+   "manufacturer": "AMD",
+   "customerReviewAverage": 4.8,
+   "customerReviewCount": 3200,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=Ryzen%205%205600%206-Core",
+   "image": null,
+   "details": [
+    {
+     "name": "Thermal Design Power",
+     "value": "65 watts"
+    }
+   ]
+  },
+  {
+   "sku": 9301307,
+   "name": "AMD - Ryzen 7 5700X 8-Core - 16-Thread 3.4 GHz (4.6 GHz Max Boost) Socket AM4 Unlocked Desktop Processor",
+   "salePrice": 159.99,
+   "regularPrice": 159.99,
+   "manufacturer": "AMD",
+   "customerReviewAverage": 4.8,
+   "customerReviewCount": 1900,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=Ryzen%207%205700X%208-Core",
+   "image": null,
+   "details": [
+    {
+     "name": "Thermal Design Power",
+     "value": "65 watts"
+    }
+   ]
+  },
+  {
+   "sku": 9808895,
+   "name": "AMD - Ryzen 7 5800XT 8-Core - 16-Thread 3.8 GHz (4.8 GHz Max Boost) Socket AM4 Unlocked Desktop Processor",
+   "salePrice": 149.99,
+   "regularPrice": 149.99,
+   "manufacturer": "AMD",
+   "customerReviewAverage": 4.6,
+   "customerReviewCount": 300,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=Ryzen%207%205800XT%208-Core",
+   "image": null,
+   "details": [
+    {
+     "name": "Thermal Design Power",
+     "value": "105 watts"
+    }
+   ]
+  },
+  {
+   "sku": 9730409,
+   "name": "AMD - Ryzen 5 8600G 6-Core - 12-Thread 4.3 GHz (5.0 GHz Max Boost) Socket AM5 Unlocked Desktop Processor with Radeon 760M Graphics",
+   "salePrice": 199.99,
+   "regularPrice": 199.99,
+   "manufacturer": "AMD",
+   "customerReviewAverage": 4.7,
+   "customerReviewCount": 610,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=Ryzen%205%208600G%206-Core",
+   "image": null,
+   "details": [
+    {
+     "name": "Thermal Design Power",
+     "value": "65 watts"
+    }
+   ]
+  },
+  {
+   "sku": 9271208,
+   "name": "AMD - Ryzen 5 7600X 6-Core - 12-Thread 4.7 GHz (5.3 GHz Max Boost) Socket AM5 Unlocked Desktop Processor",
+   "salePrice": 189.99,
+   "regularPrice": 189.99,
+   "manufacturer": "AMD",
+   "customerReviewAverage": 4.8,
+   "customerReviewCount": 2100,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=Ryzen%205%207600X%206-Core",
+   "image": null,
+   "details": [
+    {
+     "name": "Thermal Design Power",
+     "value": "105 watts"
+    }
+   ]
+  },
+  {
+   "sku": 9401229,
+   "name": "AMD - Ryzen 5 9600X 6-Core - 12-Thread 3.9 GHz (5.4 GHz Max Boost) Socket AM5 Unlocked Desktop Processor",
+   "salePrice": 179.99,
+   "regularPrice": 179.99,
+   "manufacturer": "AMD",
+   "customerReviewAverage": 4.7,
+   "customerReviewCount": 720,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=Ryzen%205%209600X%206-Core",
+   "image": null,
+   "details": [
+    {
+     "name": "Thermal Design Power",
+     "value": "65 watts"
+    }
+   ]
+  },
+  {
+   "sku": 9001979,
+   "name": "AMD - Ryzen 7 9700X 8-Core - 16-Thread 3.8 GHz (5.5 GHz Max Boost) Socket AM5 Unlocked Desktop Processor",
+   "salePrice": 279.99,
+   "regularPrice": 279.99,
+   "manufacturer": "AMD",
+   "customerReviewAverage": 4.8,
+   "customerReviewCount": 940,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=Ryzen%207%209700X%208-Core",
+   "image": null,
+   "details": [
+    {
+     "name": "Thermal Design Power",
+     "value": "65 watts"
+    }
+   ]
+  },
+  {
+   "sku": 9658231,
+   "name": "AMD - Ryzen 7 9800X3D 8-Core - 16-Thread 4.7 GHz (5.2 GHz Max Boost) Socket AM5 Unlocked Desktop Processor",
+   "salePrice": 429.99,
+   "regularPrice": 429.99,
+   "manufacturer": "AMD",
+   "customerReviewAverage": 4.9,
+   "customerReviewCount": 2600,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=Ryzen%207%209800X3D%208-Core",
+   "image": null,
+   "details": [
+    {
+     "name": "Thermal Design Power",
+     "value": "120 watts"
+    }
+   ]
+  },
+  {
+   "sku": 9137838,
+   "name": "AMD - Ryzen 7 9850X3D 8-Core - 16-Thread 4.7 GHz (5.6 GHz Max Boost) Socket AM5 Unlocked Desktop Processor",
+   "salePrice": 454.99,
+   "regularPrice": 454.99,
+   "manufacturer": "AMD",
+   "customerReviewAverage": 4.9,
+   "customerReviewCount": 640,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=Ryzen%207%209850X3D%208-Core",
+   "image": null,
+   "details": [
+    {
+     "name": "Thermal Design Power",
+     "value": "120 watts"
+    }
+   ]
+  },
+  {
+   "sku": 9383941,
+   "name": "AMD - Ryzen 9 9900X 12-Core - 24-Thread 4.4 GHz (5.6 GHz Max Boost) Socket AM5 Unlocked Desktop Processor",
+   "salePrice": 389.99,
+   "regularPrice": 389.99,
+   "manufacturer": "AMD",
+   "customerReviewAverage": 4.8,
+   "customerReviewCount": 480,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=Ryzen%209%209900X%2012-Core",
+   "image": null,
+   "details": [
+    {
+     "name": "Thermal Design Power",
+     "value": "120 watts"
+    }
+   ]
+  },
+  {
+   "sku": 9396278,
+   "name": "AMD - Ryzen 9 9950X 16-Core - 32-Thread 4.3 GHz (5.7 GHz Max Boost) Socket AM5 Unlocked Desktop Processor",
+   "salePrice": 549.99,
+   "regularPrice": 549.99,
+   "manufacturer": "AMD",
+   "customerReviewAverage": 4.8,
+   "customerReviewCount": 520,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=Ryzen%209%209950X%2016-Core",
+   "image": null,
+   "details": [
+    {
+     "name": "Thermal Design Power",
+     "value": "170 watts"
+    }
+   ]
+  },
+  {
+   "sku": 9034343,
+   "name": "AMD - Ryzen 9 9950X3D 16-Core - 32-Thread 4.3 GHz (5.7 GHz Max Boost) Socket AM5 Unlocked Desktop Processor",
+   "salePrice": 649.99,
+   "regularPrice": 649.99,
+   "manufacturer": "AMD",
+   "customerReviewAverage": 4.8,
+   "customerReviewCount": 310,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=Ryzen%209%209950X3D%2016-Core",
+   "image": null,
+   "details": [
+    {
+     "name": "Thermal Design Power",
+     "value": "170 watts"
+    }
+   ]
+  },
+  {
+   "sku": 9630365,
+   "name": "Intel - Core i3-14100F 14th Gen 4-Core 8-Thread - 3.5GHz (4.7GHz Turbo) Socket LGA1700 Desktop Processor",
+   "salePrice": 99.99,
+   "regularPrice": 99.99,
+   "manufacturer": "Intel",
+   "customerReviewAverage": 4.6,
+   "customerReviewCount": 410,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=Core%20i3-14100F%2014th%20Gen%204-Core%208-Thread",
+   "image": null,
+   "details": [
+    {
+     "name": "Thermal Design Power",
+     "value": "58 watts"
+    }
+   ]
+  },
+  {
+   "sku": 9916889,
+   "name": "Intel - Core i5-12400F 12th Gen 6-Core 12-Thread - 2.5GHz (4.4GHz Turbo) Socket LGA1700 Desktop Processor",
+   "salePrice": 109.99,
+   "regularPrice": 109.99,
+   "manufacturer": "Intel",
+   "customerReviewAverage": 4.7,
+   "customerReviewCount": 2100,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=Core%20i5-12400F%2012th%20Gen%206-Core%2012-Thread",
+   "image": null,
+   "details": [
+    {
+     "name": "Thermal Design Power",
+     "value": "65 watts"
+    }
+   ]
+  },
+  {
+   "sku": 9754229,
+   "name": "Intel - Core i5-14400F 14th Gen 10-Core 16-Thread - 2.5GHz (4.7GHz Turbo) Socket LGA1700 Desktop Processor",
+   "salePrice": 139.99,
+   "regularPrice": 139.99,
+   "manufacturer": "Intel",
+   "customerReviewAverage": 4.7,
+   "customerReviewCount": 1500,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=Core%20i5-14400F%2014th%20Gen%2010-Core%2016-Thread",
+   "image": null,
+   "details": [
+    {
+     "name": "Thermal Design Power",
+     "value": "65 watts"
+    }
+   ]
+  },
+  {
+   "sku": 9040791,
+   "name": "Intel - Core i5-14600K 14th Gen 14-Core 20-Thread - 3.5GHz (5.3GHz Turbo) Socket LGA1700 Unlocked Desktop Processor",
+   "salePrice": 199.99,
+   "regularPrice": 199.99,
+   "manufacturer": "Intel",
+   "customerReviewAverage": 4.6,
+   "customerReviewCount": 1300,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=Core%20i5-14600K%2014th%20Gen%2014-Core%2020-Thread",
+   "image": null,
+   "details": [
+    {
+     "name": "Thermal Design Power",
+     "value": "125 watts"
+    }
+   ]
+  },
+  {
+   "sku": 9254538,
+   "name": "Intel - Core i7-14700K 14th Gen 20-Core 28-Thread - 3.4GHz (5.6GHz Turbo) Socket LGA1700 Unlocked Desktop Processor",
+   "salePrice": 309.99,
+   "regularPrice": 309.99,
+   "manufacturer": "Intel",
+   "customerReviewAverage": 4.6,
+   "customerReviewCount": 1700,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=Core%20i7-14700K%2014th%20Gen%2020-Core%2028-Thread",
+   "image": null,
+   "details": [
+    {
+     "name": "Thermal Design Power",
+     "value": "125 watts"
+    }
+   ]
+  },
+  {
+   "sku": 9576867,
+   "name": "Intel - Core Ultra 5 250K Plus 18-Core 18-Thread 4.2 GHz (5.3 GHz Turbo) Socket LGA1851 Unlocked Desktop Processor",
+   "salePrice": 169.99,
+   "regularPrice": 169.99,
+   "manufacturer": "Intel",
+   "customerReviewAverage": 4.6,
+   "customerReviewCount": 230,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=Core%20Ultra%205%20250K%20Plus%2018-Core%2018-Thread%204.2%20GHz%20%285.3%20GHz%20Turbo%29%20Socket%20LGA1851%20Unlocked%20Desktop%20Processor",
+   "image": null,
+   "details": [
+    {
+     "name": "Thermal Design Power",
+     "value": "125 watts"
+    }
+   ]
+  },
+  {
+   "sku": 9438429,
+   "name": "Intel - Core Ultra 7 270K Plus 24-Core 24-Thread 3.7 GHz (5.5 GHz Turbo) Socket LGA1851 Unlocked Desktop Processor",
+   "salePrice": 289.99,
+   "regularPrice": 289.99,
+   "manufacturer": "Intel",
+   "customerReviewAverage": 4.7,
+   "customerReviewCount": 260,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=Core%20Ultra%207%20270K%20Plus%2024-Core%2024-Thread%203.7%20GHz%20%285.5%20GHz%20Turbo%29%20Socket%20LGA1851%20Unlocked%20Desktop%20Processor",
+   "image": null,
+   "details": [
+    {
+     "name": "Thermal Design Power",
+     "value": "125 watts"
+    }
+   ]
+  },
+  {
+   "sku": 9049618,
+   "name": "Intel - Core Ultra 9 285K 24-Core 24-Thread 3.7 GHz (5.7 GHz Turbo) Socket LGA1851 Unlocked Desktop Processor",
+   "salePrice": 549.99,
+   "regularPrice": 549.99,
+   "manufacturer": "Intel",
+   "customerReviewAverage": 4.3,
+   "customerReviewCount": 150,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=Core%20Ultra%209%20285K%2024-Core%2024-Thread%203.7%20GHz%20%285.7%20GHz%20Turbo%29%20Socket%20LGA1851%20Unlocked%20Desktop%20Processor",
+   "image": null,
+   "details": [
+    {
+     "name": "Thermal Design Power",
+     "value": "125 watts"
+    }
+   ]
+  },
+  {
+   "sku": 9838915,
+   "name": "AMD - Ryzen 5 5600X 6-Core - 12-Thread 3.7 GHz (4.6 GHz Max Boost) Socket AM4 Unlocked Desktop Processor",
+   "salePrice": 129.99,
+   "regularPrice": 129.99,
+   "manufacturer": "AMD",
+   "customerReviewAverage": 4.8,
+   "customerReviewCount": 4700,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=Ryzen%205%205600X%206-Core",
+   "image": null,
+   "details": [
+    {
+     "name": "Thermal Design Power",
+     "value": "65 watts"
+    }
+   ]
+  },
+  {
+   "sku": 9351902,
+   "name": "AMD - Ryzen 7 5700X3D 8-Core - 16-Thread 3.0 GHz (4.1 GHz Max Boost) Socket AM4 Unlocked Desktop Processor",
+   "salePrice": 219.99,
+   "regularPrice": 219.99,
+   "manufacturer": "AMD",
+   "customerReviewAverage": 4.8,
+   "customerReviewCount": 880,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=Ryzen%207%205700X3D%208-Core",
+   "image": null,
+   "details": [
+    {
+     "name": "Thermal Design Power",
+     "value": "105 watts"
+    }
+   ]
+  },
+  {
+   "sku": 9383691,
+   "name": "AMD - Ryzen 5 7600 6-Core - 12-Thread 3.8 GHz (5.1 GHz Max Boost) Socket AM5 Unlocked Desktop Processor",
+   "salePrice": 169.99,
+   "regularPrice": 169.99,
+   "manufacturer": "AMD",
+   "customerReviewAverage": 4.8,
+   "customerReviewCount": 1300,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=Ryzen%205%207600%206-Core",
+   "image": null,
+   "details": [
+    {
+     "name": "Thermal Design Power",
+     "value": "65 watts"
+    }
+   ]
+  },
+  {
+   "sku": 9620494,
+   "name": "AMD - Ryzen 7 7700X 8-Core - 16-Thread 4.5 GHz (5.4 GHz Max Boost) Socket AM5 Unlocked Desktop Processor",
+   "salePrice": 239.99,
+   "regularPrice": 239.99,
+   "manufacturer": "AMD",
+   "customerReviewAverage": 4.8,
+   "customerReviewCount": 1600,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=Ryzen%207%207700X%208-Core",
+   "image": null,
+   "details": [
+    {
+     "name": "Thermal Design Power",
+     "value": "105 watts"
+    }
+   ]
+  },
+  {
+   "sku": 9921496,
+   "name": "AMD - Ryzen 7 7800X3D 8-Core - 16-Thread 4.2 GHz (5.0 GHz Max Boost) Socket AM5 Unlocked Desktop Processor",
+   "salePrice": 379.99,
+   "regularPrice": 379.99,
+   "manufacturer": "AMD",
+   "customerReviewAverage": 4.9,
+   "customerReviewCount": 3900,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=Ryzen%207%207800X3D%208-Core",
+   "image": null,
+   "details": [
+    {
+     "name": "Thermal Design Power",
+     "value": "120 watts"
+    }
+   ]
+  },
+  {
+   "sku": 9463125,
+   "name": "AMD - Ryzen 7 8700G 8-Core - 16-Thread 4.2 GHz (5.1 GHz Max Boost) Socket AM5 Unlocked Desktop Processor with Radeon 780M Graphics",
+   "salePrice": 279.99,
+   "regularPrice": 279.99,
+   "manufacturer": "AMD",
+   "customerReviewAverage": 4.7,
+   "customerReviewCount": 450,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=Ryzen%207%208700G%208-Core",
+   "image": null,
+   "details": [
+    {
+     "name": "Thermal Design Power",
+     "value": "65 watts"
+    }
+   ]
+  },
+  {
+   "sku": 9999536,
+   "name": "AMD - Ryzen 5 9600 6-Core - 12-Thread 3.8 GHz (5.2 GHz Max Boost) Socket AM5 Desktop Processor",
+   "salePrice": 169.99,
+   "regularPrice": 169.99,
+   "manufacturer": "AMD",
+   "customerReviewAverage": 4.7,
+   "customerReviewCount": 210,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=Ryzen%205%209600%206-Core",
+   "image": null,
+   "details": [
+    {
+     "name": "Thermal Design Power",
+     "value": "65 watts"
+    }
+   ]
+  },
+  {
+   "sku": 9104758,
+   "name": "Intel - Core i5-13400F 13th Gen 10-Core 16-Thread - 2.5GHz (4.6GHz Turbo) Socket LGA1700 Desktop Processor",
+   "salePrice": 129.99,
+   "regularPrice": 129.99,
+   "manufacturer": "Intel",
+   "customerReviewAverage": 4.7,
+   "customerReviewCount": 1800,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=Core%20i5-13400F%2013th%20Gen%2010-Core%2016-Thread",
+   "image": null,
+   "details": [
+    {
+     "name": "Thermal Design Power",
+     "value": "65 watts"
+    }
+   ]
+  },
+  {
+   "sku": 9458453,
+   "name": "Intel - Core i5-14400 14th Gen 10-Core 16-Thread - 2.5GHz (4.7GHz Turbo) Socket LGA1700 Desktop Processor",
+   "salePrice": 169.99,
+   "regularPrice": 169.99,
+   "manufacturer": "Intel",
+   "customerReviewAverage": 4.7,
+   "customerReviewCount": 640,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=Core%20i5-14400%2014th%20Gen%2010-Core%2016-Thread",
+   "image": null,
+   "details": [
+    {
+     "name": "Thermal Design Power",
+     "value": "65 watts"
+    }
+   ]
+  },
+  {
+   "sku": 9331277,
+   "name": "Intel - Core i9-14900K 14th Gen 24-Core 32-Thread - 3.2GHz (6.0GHz Turbo) Socket LGA1700 Unlocked Desktop Processor",
+   "salePrice": 429.99,
+   "regularPrice": 429.99,
+   "manufacturer": "Intel",
+   "customerReviewAverage": 4.5,
+   "customerReviewCount": 1900,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=Core%20i9-14900K%2014th%20Gen%2024-Core%2032-Thread",
+   "image": null,
+   "details": [
+    {
+     "name": "Thermal Design Power",
+     "value": "125 watts"
+    }
+   ]
+  },
+  {
+   "sku": 9736691,
+   "name": "Intel - Core Ultra 5 245K 14-Core 14-Thread 4.2 GHz (5.2 GHz Turbo) Socket LGA1851 Unlocked Desktop Processor",
+   "salePrice": 189.99,
+   "regularPrice": 189.99,
+   "manufacturer": "Intel",
+   "customerReviewAverage": 4.4,
+   "customerReviewCount": 320,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=Core%20Ultra%205%20245K%2014-Core%2014-Thread%204.2%20GHz%20%285.2%20GHz%20Turbo%29%20Socket%20LGA1851%20Unlocked%20Desktop%20Processor",
+   "image": null,
+   "details": [
+    {
+     "name": "Thermal Design Power",
+     "value": "125 watts"
+    }
+   ]
+  },
+  {
+   "sku": 9213388,
+   "name": "Intel - Core Ultra 7 265K 20-Core 20-Thread 3.9 GHz (5.5 GHz Turbo) Socket LGA1851 Unlocked Desktop Processor",
+   "salePrice": 279.99,
+   "regularPrice": 279.99,
+   "manufacturer": "Intel",
+   "customerReviewAverage": 4.5,
+   "customerReviewCount": 540,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=Core%20Ultra%207%20265K%2020-Core%2020-Thread%203.9%20GHz%20%285.5%20GHz%20Turbo%29%20Socket%20LGA1851%20Unlocked%20Desktop%20Processor",
+   "image": null,
+   "details": [
+    {
+     "name": "Thermal Design Power",
+     "value": "125 watts"
+    }
+   ]
+  }
+ ]
+}

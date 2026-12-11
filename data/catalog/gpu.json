@@ -1,0 +1,491 @@
+{
+ "category": "gpu",
+ "note": "Products in Best Buy title format, December 2026 prices.",
+ "fetched_at": "2026-12",
+ "products": [
+  {
+   "sku": 9624880,
+   "name": "ASUS - Dual NVIDIA GeForce RTX 3050 6GB GDDR6 PCI Express 4.0 Graphics Card - Black",
+   "salePrice": 229.99,
+   "regularPrice": 229.99,
+   "manufacturer": "ASUS",
+   "customerReviewAverage": 4.4,
+   "customerReviewCount": 640,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=Dual%20NVIDIA%20GeForce%20RTX%203050%206GB%20GDDR6%20PCI%20Express%204.0%20Graphics%20Card",
+   "image": null,
+   "details": [
+    {
+     "name": "Graphics Card Length",
+     "value": "200 millimeters"
+    },
+    {
+     "name": "Recommended Power Supply",
+     "value": "300 watts"
+    }
+   ]
+  },
+  {
+   "sku": 9274449,
+   "name": "Intel - Arc B570 10GB GDDR6 PCI Express 4.0 Graphics Card - Black",
+   "salePrice": 299.99,
+   "regularPrice": 299.99,
+   "manufacturer": "Intel",
+   "customerReviewAverage": 4.4,
+   "customerReviewCount": 260,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=Arc%20B570%2010GB%20GDDR6%20PCI%20Express%204.0%20Graphics%20Card",
+   "image": null,
+   "details": [
+    {
+     "name": "Graphics Card Length",
+     "value": "272 millimeters"
+    },
+    {
+     "name": "Recommended Power Supply",
+     "value": "500 watts"
+    }
+   ]
+  },
+  {
+   "sku": 9049852,
+   "name": "Intel - Arc B580 12GB GDDR6 PCI Express 4.0 Graphics Card - Black",
+   "salePrice": 359.99,
+   "regularPrice": 359.99,
+   "manufacturer": "Intel",
+   "customerReviewAverage": 4.5,
+   "customerReviewCount": 820,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=Arc%20B580%2012GB%20GDDR6%20PCI%20Express%204.0%20Graphics%20Card",
+   "image": null,
+   "details": [
+    {
+     "name": "Graphics Card Length",
+     "value": "272 millimeters"
+    },
+    {
+     "name": "Recommended Power Supply",
+     "value": "600 watts"
+    }
+   ]
+  },
+  {
+   "sku": 9241305,
+   "name": "GIGABYTE - NVIDIA GeForce RTX 5050 8GB GDDR6 PCI Express 5.0 Graphics Card - Black",
+   "salePrice": 349.99,
+   "regularPrice": 349.99,
+   "manufacturer": "GIGABYTE",
+   "customerReviewAverage": 4.3,
+   "customerReviewCount": 90,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=NVIDIA%20GeForce%20RTX%205050%208GB%20GDDR6%20PCI%20Express%205.0%20Graphics%20Card",
+   "image": null,
+   "details": [
+    {
+     "name": "Graphics Card Length",
+     "value": "192 millimeters"
+    },
+    {
+     "name": "Recommended Power Supply",
+     "value": "550 watts"
+    }
+   ]
+  },
+  {
+   "sku": 9156335,
+   "name": "MSI - NVIDIA GeForce RTX 5060 8GB GDDR7 PCI Express 5.0 Graphics Card - Black",
+   "salePrice": 479.99,
+   "regularPrice": 479.99,
+   "manufacturer": "MSI",
+   "customerReviewAverage": 4.5,
+   "customerReviewCount": 380,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=NVIDIA%20GeForce%20RTX%205060%208GB%20GDDR7%20PCI%20Express%205.0%20Graphics%20Card",
+   "image": null,
+   "details": [
+    {
+     "name": "Graphics Card Length",
+     "value": "197 millimeters"
+    },
+    {
+     "name": "Recommended Power Supply",
+     "value": "550 watts"
+    }
+   ]
+  },
+  {
+   "sku": 9927665,
+   "name": "XFX - Swift AMD Radeon RX 9060 XT 16GB GDDR6 PCI Express 5.0 Gaming Graphics Card - Black",
+   "salePrice": 699.99,
+   "regularPrice": 699.99,
+   "manufacturer": "XFX",
+   "customerReviewAverage": 4.6,
+   "customerReviewCount": 290,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=Swift%20AMD%20Radeon%20RX%209060%20XT%2016GB%20GDDR6%20PCI%20Express%205.0%20Gaming%20Graphics%20Card",
+   "image": null,
+   "details": [
+    {
+     "name": "Graphics Card Length",
+     "value": "260 millimeters"
+    },
+    {
+     "name": "Recommended Power Supply",
+     "value": "450 watts"
+    }
+   ]
+  },
+  {
+   "sku": 9521470,
+   "name": "ASUS - Prime NVIDIA GeForce RTX 5060 Ti 16GB GDDR7 PCI Express 5.0 Graphics Card - Black",
+   "salePrice": 799.99,
+   "regularPrice": 799.99,
+   "manufacturer": "ASUS",
+   "customerReviewAverage": 4.6,
+   "customerReviewCount": 520,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=Prime%20NVIDIA%20GeForce%20RTX%205060%20Ti%2016GB%20GDDR7%20PCI%20Express%205.0%20Graphics%20Card",
+   "image": null,
+   "details": [
+    {
+     "name": "Graphics Card Length",
+     "value": "304 millimeters"
+    },
+    {
+     "name": "Recommended Power Supply",
+     "value": "650 watts"
+    }
+   ]
+  },
+  {
+   "sku": 9748690,
+   "name": "XFX - Swift AMD Radeon RX 9070 16GB GDDR6 PCI Express 5.0 Gaming Graphics Card - White",
+   "salePrice": 749.99,
+   "regularPrice": 749.99,
+   "manufacturer": "XFX",
+   "customerReviewAverage": 4.7,
+   "customerReviewCount": 340,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=Swift%20AMD%20Radeon%20RX%209070%2016GB%20GDDR6%20PCI%20Express%205.0%20Gaming%20Graphics%20Card",
+   "image": null,
+   "details": [
+    {
+     "name": "Graphics Card Length",
+     "value": "320 millimeters"
+    },
+    {
+     "name": "Recommended Power Supply",
+     "value": "700 watts"
+    }
+   ]
+  },
+  {
+   "sku": 9123790,
+   "name": "XFX - Swift AMD Radeon RX 9070 XT 16GB GDDR6 PCI Express 5.0 Gaming Graphics Card - Black",
+   "salePrice": 799.99,
+   "regularPrice": 799.99,
+   "manufacturer": "XFX",
+   "customerReviewAverage": 4.7,
+   "customerReviewCount": 610,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=Swift%20AMD%20Radeon%20RX%209070%20XT%2016GB%20GDDR6%20PCI%20Express%205.0%20Gaming%20Graphics%20Card",
+   "image": null,
+   "details": [
+    {
+     "name": "Graphics Card Length",
+     "value": "335 millimeters"
+    },
+    {
+     "name": "Recommended Power Supply",
+     "value": "800 watts"
+    }
+   ]
+  },
+  {
+   "sku": 9637783,
+   "name": "NVIDIA - GeForce RTX 5070 12GB GDDR7 Graphics Card - Black",
+   "salePrice": 879.99,
+   "regularPrice": 879.99,
+   "manufacturer": "NVIDIA",
+   "customerReviewAverage": 4.7,
+   "customerReviewCount": 1100,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=GeForce%20RTX%205070%2012GB%20GDDR7%20Graphics%20Card",
+   "image": null,
+   "details": [
+    {
+     "name": "Graphics Card Length",
+     "value": "242 millimeters"
+    },
+    {
+     "name": "Recommended Power Supply",
+     "value": "650 watts"
+    }
+   ]
+  },
+  {
+   "sku": 9223624,
+   "name": "ASUS - Prime NVIDIA GeForce RTX 5070 Ti 16GB GDDR7 PCI Express 5.0 Graphics Card - Black",
+   "salePrice": 1299.99,
+   "regularPrice": 1299.99,
+   "manufacturer": "ASUS",
+   "customerReviewAverage": 4.7,
+   "customerReviewCount": 480,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=Prime%20NVIDIA%20GeForce%20RTX%205070%20Ti%2016GB%20GDDR7%20PCI%20Express%205.0%20Graphics%20Card",
+   "image": null,
+   "details": [
+    {
+     "name": "Graphics Card Length",
+     "value": "304 millimeters"
+    },
+    {
+     "name": "Recommended Power Supply",
+     "value": "750 watts"
+    }
+   ]
+  },
+  {
+   "sku": 9061719,
+   "name": "PNY - NVIDIA GeForce RTX 5080 16GB GDDR7 PCI Express 5.0 Graphics Card - Black",
+   "salePrice": 1999.99,
+   "regularPrice": 1999.99,
+   "manufacturer": "PNY",
+   "customerReviewAverage": 4.6,
+   "customerReviewCount": 260,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=NVIDIA%20GeForce%20RTX%205080%2016GB%20GDDR7%20PCI%20Express%205.0%20Graphics%20Card",
+   "image": null,
+   "details": [
+    {
+     "name": "Graphics Card Length",
+     "value": "332 millimeters"
+    },
+    {
+     "name": "Recommended Power Supply",
+     "value": "850 watts"
+    }
+   ]
+  },
+  {
+   "sku": 9539677,
+   "name": "NVIDIA - GeForce RTX 5090 32GB GDDR7 Graphics Card - Dark Gun Metal",
+   "salePrice": 6599.99,
+   "regularPrice": 6599.99,
+   "manufacturer": "NVIDIA",
+   "customerReviewAverage": 4.6,
+   "customerReviewCount": 410,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=GeForce%20RTX%205090%2032GB%20GDDR7%20Graphics%20Card",
+   "image": null,
+   "details": [
+    {
+     "name": "Graphics Card Length",
+     "value": "304 millimeters"
+    },
+    {
+     "name": "Recommended Power Supply",
+     "value": "1000 watts"
+    }
+   ]
+  },
+  {
+   "sku": 9713990,
+   "name": "XFX - Speedster SWFT 210 AMD Radeon RX 7600 8GB GDDR6 PCI Express 4.0 Gaming Graphics Card - Black",
+   "salePrice": 299.99,
+   "regularPrice": 299.99,
+   "manufacturer": "XFX",
+   "customerReviewAverage": 4.5,
+   "customerReviewCount": 1700,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=Speedster%20SWFT%20210%20AMD%20Radeon%20RX%207600%208GB%20GDDR6%20PCI%20Express%204.0%20Gaming%20Graphics%20Card",
+   "image": null,
+   "details": [
+    {
+     "name": "Graphics Card Length",
+     "value": "240 millimeters"
+    },
+    {
+     "name": "Recommended Power Supply",
+     "value": "550 watts"
+    }
+   ]
+  },
+  {
+   "sku": 9027678,
+   "name": "ASRock - Challenger Intel Arc B580 12GB GDDR6 PCI Express 4.0 Graphics Card - Black",
+   "salePrice": 369.99,
+   "regularPrice": 369.99,
+   "manufacturer": "ASRock",
+   "customerReviewAverage": 4.4,
+   "customerReviewCount": 310,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=Challenger%20Intel%20Arc%20B580%2012GB%20GDDR6%20PCI%20Express%204.0%20Graphics%20Card",
+   "image": null,
+   "details": [
+    {
+     "name": "Graphics Card Length",
+     "value": "270 millimeters"
+    },
+    {
+     "name": "Recommended Power Supply",
+     "value": "600 watts"
+    }
+   ]
+  },
+  {
+   "sku": 9695736,
+   "name": "GIGABYTE - NVIDIA GeForce RTX 5060 WINDFORCE OC 8GB GDDR7 PCI Express 5.0 Graphics Card - Black",
+   "salePrice": 489.99,
+   "regularPrice": 489.99,
+   "manufacturer": "GIGABYTE",
+   "customerReviewAverage": 4.5,
+   "customerReviewCount": 260,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=NVIDIA%20GeForce%20RTX%205060%20WINDFORCE%20OC%208GB%20GDDR7%20PCI%20Express%205.0%20Graphics%20Card",
+   "image": null,
+   "details": [
+    {
+     "name": "Graphics Card Length",
+     "value": "199 millimeters"
+    },
+    {
+     "name": "Recommended Power Supply",
+     "value": "550 watts"
+    }
+   ]
+  },
+  {
+   "sku": 9231017,
+   "name": "Sapphire - PULSE AMD Radeon RX 9060 XT 8GB GDDR6 PCI Express 5.0 Gaming Graphics Card - Black",
+   "salePrice": 449.99,
+   "regularPrice": 449.99,
+   "manufacturer": "Sapphire",
+   "customerReviewAverage": 4.5,
+   "customerReviewCount": 190,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=PULSE%20AMD%20Radeon%20RX%209060%20XT%208GB%20GDDR6%20PCI%20Express%205.0%20Gaming%20Graphics%20Card",
+   "image": null,
+   "details": [
+    {
+     "name": "Graphics Card Length",
+     "value": "240 millimeters"
+    },
+    {
+     "name": "Recommended Power Supply",
+     "value": "450 watts"
+    }
+   ]
+  },
+  {
+   "sku": 9453762,
+   "name": "MSI - NVIDIA GeForce RTX 5060 Ti 8GB GDDR7 PCI Express 5.0 Graphics Card - Black",
+   "salePrice": 529.99,
+   "regularPrice": 529.99,
+   "manufacturer": "MSI",
+   "customerReviewAverage": 4.4,
+   "customerReviewCount": 230,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=NVIDIA%20GeForce%20RTX%205060%20Ti%208GB%20GDDR7%20PCI%20Express%205.0%20Graphics%20Card",
+   "image": null,
+   "details": [
+    {
+     "name": "Graphics Card Length",
+     "value": "197 millimeters"
+    },
+    {
+     "name": "Recommended Power Supply",
+     "value": "600 watts"
+    }
+   ]
+  },
+  {
+   "sku": 9512176,
+   "name": "GIGABYTE - NVIDIA GeForce RTX 5070 WINDFORCE OC 12GB GDDR7 PCI Express 5.0 Graphics Card - Black",
+   "salePrice": 899.99,
+   "regularPrice": 899.99,
+   "manufacturer": "GIGABYTE",
+   "customerReviewAverage": 4.6,
+   "customerReviewCount": 520,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=NVIDIA%20GeForce%20RTX%205070%20WINDFORCE%20OC%2012GB%20GDDR7%20PCI%20Express%205.0%20Graphics%20Card",
+   "image": null,
+   "details": [
+    {
+     "name": "Graphics Card Length",
+     "value": "288 millimeters"
+    },
+    {
+     "name": "Recommended Power Supply",
+     "value": "650 watts"
+    }
+   ]
+  },
+  {
+   "sku": 9279201,
+   "name": "Sapphire - NITRO+ AMD Radeon RX 9070 XT 16GB GDDR6 PCI Express 5.0 Gaming Graphics Card - Black",
+   "salePrice": 899.99,
+   "regularPrice": 899.99,
+   "manufacturer": "Sapphire",
+   "customerReviewAverage": 4.8,
+   "customerReviewCount": 410,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=NITRO%2B%20AMD%20Radeon%20RX%209070%20XT%2016GB%20GDDR6%20PCI%20Express%205.0%20Gaming%20Graphics%20Card",
+   "image": null,
+   "details": [
+    {
+     "name": "Graphics Card Length",
+     "value": "320 millimeters"
+    },
+    {
+     "name": "Recommended Power Supply",
+     "value": "850 watts"
+    }
+   ]
+  },
+  {
+   "sku": 9165979,
+   "name": "MSI - NVIDIA GeForce RTX 5070 Ti GAMING TRIO OC 16GB GDDR7 PCI Express 5.0 Graphics Card - Black",
+   "salePrice": 1399.99,
+   "regularPrice": 1399.99,
+   "manufacturer": "MSI",
+   "customerReviewAverage": 4.7,
+   "customerReviewCount": 300,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=NVIDIA%20GeForce%20RTX%205070%20Ti%20GAMING%20TRIO%20OC%2016GB%20GDDR7%20PCI%20Express%205.0%20Graphics%20Card",
+   "image": null,
+   "details": [
+    {
+     "name": "Graphics Card Length",
+     "value": "338 millimeters"
+    },
+    {
+     "name": "Recommended Power Supply",
+     "value": "750 watts"
+    }
+   ]
+  },
+  {
+   "sku": 9206753,
+   "name": "ASUS - TUF Gaming NVIDIA GeForce RTX 5080 OC 16GB GDDR7 PCI Express 5.0 Graphics Card - Black",
+   "salePrice": 2199.99,
+   "regularPrice": 2199.99,
+   "manufacturer": "ASUS",
+   "customerReviewAverage": 4.7,
+   "customerReviewCount": 150,
+   "onlineAvailability": true,
+   "url": "https://www.bestbuy.com/site/searchpage.jsp?st=TUF%20Gaming%20NVIDIA%20GeForce%20RTX%205080%20OC%2016GB%20GDDR7%20PCI%20Express%205.0%20Graphics%20Card",
+   "image": null,
+   "details": [
+    {
+     "name": "Graphics Card Length",
+     "value": "348 millimeters"
+    },
+    {
+     "name": "Recommended Power Supply",
+     "value": "850 watts"
+    }
+   ]
+  }
+ ]
+}

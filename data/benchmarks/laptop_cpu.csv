@@ -1,0 +1,80 @@
+# Common laptop CPUs: cores, max boost clock (GHz), architecture, power class, integrated GPU.
+# power: hx (55W+), h (35-55W), u (15-28W). Unlisted chips are estimated from the model number.
+chip,cores,boost_ghz,arch,power,igpu
+Core i9-14900HX,24,5.8,Raptor Lake Refresh,hx,UHD Graphics
+Core i9-13900HX,24,5.4,Raptor Lake,hx,UHD Graphics
+Core i7-14700HX,20,5.5,Raptor Lake Refresh,hx,UHD Graphics
+Core i7-14650HX,16,5.2,Raptor Lake Refresh,hx,UHD Graphics
+Core i7-13650HX,14,4.9,Raptor Lake,hx,UHD Graphics
+Core i7-13700H,14,5.0,Raptor Lake,h,Iris Xe
+Core i7-13620H,10,4.9,Raptor Lake,h,UHD Graphics
+Core i7-1355U,10,5.0,Raptor Lake,u,Iris Xe
+Core i7-1255U,10,4.7,Alder Lake,u,Iris Xe
+Core i5-14450HX,10,4.8,Raptor Lake Refresh,hx,UHD Graphics
+Core i5-13450HX,10,4.6,Raptor Lake,hx,UHD Graphics
+Core i5-12450HX,8,4.4,Alder Lake,hx,UHD Graphics
+Core i5-13420H,8,4.6,Raptor Lake,h,UHD Graphics
+Core i5-12450H,8,4.4,Alder Lake,h,UHD Graphics
+Core i5-1335U,10,4.6,Raptor Lake,u,Iris Xe
+Core i5-1334U,10,4.6,Raptor Lake,u,Iris Xe
+Core i5-1235U,10,4.4,Alder Lake,u,Iris Xe
+Core i3-1315U,6,4.5,Raptor Lake,u,UHD Graphics
+Core i3-N305,8,3.8,Low Power,u,UHD Graphics
+Core i3-1215U,6,4.4,Alder Lake,u,UHD Graphics
+Core 7 240H,10,5.2,Raptor Lake,h,UHD Graphics
+Core 5 210H,8,4.8,Raptor Lake,h,UHD Graphics
+Core 7 150U,10,5.4,Raptor Lake,u,Intel Graphics
+Core 5 120U,10,5.0,Raptor Lake,u,Intel Graphics
+Core Ultra X9 388H,16,5.1,Panther Lake,h,Arc B390
+Core Ultra X7 358H,16,4.8,Panther Lake,h,Arc B390
+Core Ultra 7 355,8,4.7,Panther Lake,u,Arc B370
+Core Ultra 5 325,8,4.5,Panther Lake,u,Arc B370
+Ryzen 7 260,8,5.1,Zen 4,h,Radeon 780M
+Ryzen 7 250,8,5.1,Zen 4,h,Radeon 780M
+Ryzen 5 220,6,4.9,Zen 4,h,Radeon 740M
+Core Ultra 9 275HX,24,5.4,Arrow Lake,hx,Intel Graphics
+Core Ultra 9 185H,16,5.1,Meteor Lake,h,Arc Meteor Lake
+Core Ultra 9 285H,16,5.4,Arrow Lake,h,Arc Meteor Lake
+Core Ultra 7 255H,16,5.1,Arrow Lake,h,Arc Meteor Lake
+Core Ultra 7 155H,16,4.8,Meteor Lake,h,Arc Meteor Lake
+Core Ultra 7 155U,12,4.8,Meteor Lake,u,Intel Graphics
+Core Ultra 7 258V,8,4.8,Lunar Lake,u,Arc 140V
+Core Ultra 7 256V,8,4.8,Lunar Lake,u,Arc 140V
+Core Ultra 5 226V,8,4.5,Lunar Lake,u,Arc 130V
+Core Ultra 5 125H,14,4.5,Meteor Lake,h,Arc Meteor Lake
+Core Ultra 5 125U,12,4.3,Meteor Lake,u,Intel Graphics
+Ryzen AI 9 HX 370,12,5.1,Zen 5,h,Radeon 890M
+Ryzen AI 9 365,10,5.0,Zen 5,h,Radeon 880M
+Ryzen AI 7 350,8,5.0,Zen 5,h,Radeon 860M
+Ryzen AI 5 340,6,4.8,Zen 5,h,Radeon 740M
+Ryzen 9 8945HS,8,5.2,Zen 4,h,Radeon 780M
+Ryzen 9 7945HX,16,5.4,Zen 4,hx,Radeon Basic
+Ryzen 9 7940HS,8,5.2,Zen 4,h,Radeon 780M
+Ryzen 7 8845HS,8,5.1,Zen 4,h,Radeon 780M
+Ryzen 7 7840HS,8,5.1,Zen 4,h,Radeon 780M
+Ryzen 7 7735HS,8,4.75,Zen 3+,h,Radeon 680M
+Ryzen 7 7435HS,8,4.5,Zen 3,h,
+Ryzen 7 7730U,8,4.5,Zen 3,u,Radeon Vega
+Ryzen 5 8645HS,6,5.0,Zen 4,h,Radeon 760M
+Ryzen 5 7640HS,6,5.0,Zen 4,h,Radeon 760M
+Ryzen 5 7535HS,6,4.55,Zen 3+,h,Radeon 660M
+Ryzen 5 7530U,6,4.5,Zen 3,u,Radeon Vega
+Ryzen 5 7520U,4,4.3,Zen 2,u,Radeon Basic
+Ryzen 3 7320U,4,4.1,Zen 2,u,Radeon Basic
+Apple M5 Pro,15,4.6,Apple M5,h,Apple M5 Pro
+Apple M5,10,4.6,Apple M5,u,Apple M5
+Apple A18 Pro,6,4.05,Apple A18,u,Apple A18 Pro
+Apple M4 Max,16,4.5,Apple M4,h,Apple M4 Max
+Apple M4 Pro,14,4.5,Apple M4,h,Apple M4 Pro
+Apple M4,10,4.4,Apple M4,u,Apple M4
+Apple M3 Pro,12,4.05,Apple M3,h,Apple M3 Pro
+Apple M3,8,4.05,Apple M3,u,Apple M3
+Apple M2,8,3.5,Apple M2,u,Apple M2
+Apple M1,8,3.2,Apple M1,u,Apple M1
+Snapdragon X2 Elite,18,4.7,Snapdragon X2,u,Snapdragon X2 Elite
+Snapdragon X Elite,12,3.8,Snapdragon X,u,Snapdragon X Elite
+Snapdragon X Plus,10,3.4,Snapdragon X,u,Snapdragon X Plus
+Celeron N4500,2,2.8,Low Power,u,UHD Graphics
+Celeron N4020,2,2.8,Low Power,u,UHD Graphics
+Intel N100,4,3.4,Low Power,u,UHD Graphics
+Intel N200,4,3.7,Low Power,u,UHD Graphics
